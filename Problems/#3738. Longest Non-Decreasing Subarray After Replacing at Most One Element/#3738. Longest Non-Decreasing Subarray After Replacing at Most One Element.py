@@ -1,18 +1,17 @@
-# ======================================================================
-# 3738. Longest Non-Decreasing Subarray After Replacing at Most One
-# Element
+# ==========================================================================
+# 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
 # Difficulty: Medium
 # Tags: Array, Dynamic Programming
 # URL:
 # https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
-# 3 approaches, brute force -> optimal. Each block below is a complete
-# class Solution: paste ONE of them into LeetCode.
-# ======================================================================
+# 4 approaches, brute force -> optimal. Each block below is a complete class
+# Solution: paste ONE of them into LeetCode.
+# ==========================================================================
 
-# ----------------------------------------------------------------------
-# Approach 1 of 3: Recount Every Run
+# --------------------------------------------------------------------------
+# Approach 1 of 4: Recount Every Run
 # Time: O(n^2) Space: O(n)
-# ----------------------------------------------------------------------
+# --------------------------------------------------------------------------
 class Solution:
     def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
@@ -48,10 +47,10 @@ class Solution:
             return 1
         return self.startLen(nums, i + 1) + 1
 
-# ----------------------------------------------------------------------
-# Approach 2 of 3: Remember Every Run
+# --------------------------------------------------------------------------
+# Approach 2 of 4: Remember Every Run
 # Time: O(n) Space: O(n)
-# ----------------------------------------------------------------------
+# --------------------------------------------------------------------------
 class Solution:
     def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
@@ -100,10 +99,10 @@ class Solution:
             memo[i] = self.startLen(nums, i + 1, memo) + 1
         return memo[i]
 
-# ----------------------------------------------------------------------
-# Approach 3 of 3: Prefix and Suffix Arrays (optimal)
+# --------------------------------------------------------------------------
+# Approach 3 of 4: Prefix and Suffix Arrays
 # Time: O(n) Space: O(n)
-# ----------------------------------------------------------------------
+# --------------------------------------------------------------------------
 class Solution:
     def longestSubarray(self, nums: List[int]) -> int:
         n = len(nums)
@@ -133,4 +132,35 @@ class Solution:
                 best = max(best, left + 1 + right)
             else:
                 best = max(best, max(left, right) + 1)
+        return best
+
+# --------------------------------------------------------------------------
+# Approach 4 of 4: Previous Run Length (optimal)
+# Time: O(n) Space: O(1)
+# --------------------------------------------------------------------------
+class Solution:
+    def longestSubarray(self, nums: List[int]) -> int:
+        n = len(nums)
+        best = 1
+        # length of the run just before the current one
+        prevLen = 0
+        start = 0
+        while start < n:
+            # grow the run while it never goes down
+            end = start
+            while end + 1 < n and nums[end] <= nums[end + 1]:
+                end += 1
+            runLen = end - start + 1
+            # replace a neighbor to extend this run by one
+            best = max(best, min(n, runLen + 1))
+            if start > 0:
+                # replace the last number of the previous run?
+                fixLast = prevLen == 1 or nums[start - 2] <= nums[start]
+                # or the first number of this run?
+                fixFirst = runLen == 1 or nums[start - 1] <= nums[start + 1]
+                # either one joins both runs into one
+                if fixLast or fixFirst:
+                    best = max(best, prevLen + runLen)
+            prevLen = runLen
+            start = end + 1
         return best

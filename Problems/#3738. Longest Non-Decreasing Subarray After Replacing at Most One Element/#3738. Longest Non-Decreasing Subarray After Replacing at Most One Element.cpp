@@ -1,18 +1,17 @@
-// ======================================================================
-// 3738. Longest Non-Decreasing Subarray After Replacing at Most One
-// Element
+// ===============================================================================
+// 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
 // Difficulty: Medium
 // Tags: Array, Dynamic Programming
 // URL:
 // https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
-// 3 approaches, brute force -> optimal. Each block below is a complete
-// class Solution: paste ONE of them into LeetCode.
-// ======================================================================
+// 4 approaches, brute force -> optimal. Each block below is a complete class
+// Solution: paste ONE of them into LeetCode.
+// ===============================================================================
 
-// ----------------------------------------------------------------------
-// Approach 1 of 3: Recount Every Run
+// -------------------------------------------------------------------------------
+// Approach 1 of 4: Recount Every Run
 // Time: O(n^2) Space: O(n)
-// ----------------------------------------------------------------------
+// -------------------------------------------------------------------------------
 class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
@@ -51,10 +50,10 @@ public:
     }
 };
 
-// ----------------------------------------------------------------------
-// Approach 2 of 3: Remember Every Run
+// -------------------------------------------------------------------------------
+// Approach 2 of 4: Remember Every Run
 // Time: O(n) Space: O(n)
-// ----------------------------------------------------------------------
+// -------------------------------------------------------------------------------
 class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
@@ -108,10 +107,10 @@ public:
     }
 };
 
-// ----------------------------------------------------------------------
-// Approach 3 of 3: Prefix and Suffix Arrays (optimal)
+// -------------------------------------------------------------------------------
+// Approach 3 of 4: Prefix and Suffix Arrays
 // Time: O(n) Space: O(n)
-// ----------------------------------------------------------------------
+// -------------------------------------------------------------------------------
 class Solution {
 public:
     int longestSubarray(vector<int>& nums) {
@@ -146,25 +145,60 @@ public:
     }
 };
 
-// ----------------------------------------------------------------------
+// -------------------------------------------------------------------------------
+// Approach 4 of 4: Previous Run Length (optimal)
+// Time: O(n) Space: O(1)
+// -------------------------------------------------------------------------------
+class Solution {
+public:
+    int longestSubarray(vector<int>& nums) {
+        int n = nums.size();
+        int best = 1;
+        // length of the run just before the current one
+        int prevLen = 0;
+        int start = 0;
+        while (start < n) {
+            // grow the run while it never goes down
+            int end = start;
+            while (end + 1 < n && nums[end] <= nums[end + 1]) end++;
+            int runLen = end - start + 1;
+            // replace a neighbor to extend this run by one
+            best = max(best, min(n, runLen + 1));
+            if (start > 0) {
+                // replace the last number of the previous run?
+                bool fixLast = prevLen == 1 || nums[start - 2] <= nums[start];
+                // or the first number of this run?
+                bool fixFirst = runLen == 1 || nums[start - 1] <= nums[start + 1];
+                // either one joins both runs into one
+                if (fixLast || fixFirst) best = max(best, prevLen + runLen);
+            }
+            prevLen = runLen;
+            start = end + 1;
+        }
+        return best;
+    }
+};
+
+// -------------------------------------------------------------------------------
 // Compact: the version shown in the 60-second Short
-// ----------------------------------------------------------------------
+// -------------------------------------------------------------------------------
 class Solution {
 public:
   int longestSubarray(vector<int>& a) {
-    int n = a.size(), best = 0;
-    // pre[i]: run ending at i, suf[i]: run starting at i
-    vector<int> pre(n, 1), suf(n, 1);
-    for (int i = 1; i < n; i++)
-      if (a[i - 1] <= a[i]) pre[i] = pre[i - 1] + 1;
-    for (int i = n - 2; i >= 0; i--)
-      if (a[i] <= a[i + 1]) suf[i] = suf[i + 1] + 1;
-    // replace a[i]: join both runs, or extend one
-    for (int i = 0; i < n; i++) {
-      int l = i > 0 ? pre[i - 1] : 0;
-      int r = i < n - 1 ? suf[i + 1] : 0;
-      if (l && r && a[i - 1] <= a[i + 1]) best = max(best, l + 1 + r);
-      else best = max(best, max(l, r) + 1);
+    int n = a.size(), best = 1, prev = 0, s = 0;
+    // walk runs; keep only the previous run's length
+    while (s < n) {
+      int e = s;
+      while (e + 1 < n && a[e] <= a[e + 1]) e++;
+      int len = e - s + 1;
+      // replace a neighbor: this run grows by one
+      best = max(best, min(n, len + 1));
+      // replace either side of a break: runs join
+      if (s > 0 && (prev == 1 || a[s - 2] <= a[s] ||
+                    len == 1 || a[s - 1] <= a[s + 1]))
+        best = max(best, prev + len);
+      prev = len;
+      s = e + 1;
     }
     return best;
   }

@@ -1,18 +1,17 @@
-// =================================================================
-// 3738. Longest Non-Decreasing Subarray After Replacing at Most One
-// Element
+// ==================================================================================
+// 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
 // Difficulty: Medium
 // Tags: Array, Dynamic Programming
 // URL:
 // https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
-// 3 approaches, brute force -> optimal. Each block below is a
-// complete class Solution: paste ONE of them into LeetCode.
-// =================================================================
+// 4 approaches, brute force -> optimal. Each block below is a complete class
+// Solution: paste ONE of them into LeetCode.
+// ==================================================================================
 
-// -----------------------------------------------------------------
-// Approach 1 of 3: Recount Every Run
+// ----------------------------------------------------------------------------------
+// Approach 1 of 4: Recount Every Run
 // Time: O(n^2) Space: O(n)
-// -----------------------------------------------------------------
+// ----------------------------------------------------------------------------------
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
@@ -50,10 +49,10 @@ class Solution {
     }
 }
 
-// -----------------------------------------------------------------
-// Approach 2 of 3: Remember Every Run
+// ----------------------------------------------------------------------------------
+// Approach 2 of 4: Remember Every Run
 // Time: O(n) Space: O(n)
-// -----------------------------------------------------------------
+// ----------------------------------------------------------------------------------
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
@@ -108,10 +107,10 @@ class Solution {
     }
 }
 
-// -----------------------------------------------------------------
-// Approach 3 of 3: Prefix and Suffix Arrays (optimal)
+// ----------------------------------------------------------------------------------
+// Approach 3 of 4: Prefix and Suffix Arrays
 // Time: O(n) Space: O(n)
-// -----------------------------------------------------------------
+// ----------------------------------------------------------------------------------
 class Solution {
     public int longestSubarray(int[] nums) {
         int n = nums.length;
@@ -142,6 +141,39 @@ class Solution {
             } else {
                 best = Math.max(best, Math.max(left, right) + 1);
             }
+        }
+        return best;
+    }
+}
+
+// ----------------------------------------------------------------------------------
+// Approach 4 of 4: Previous Run Length (optimal)
+// Time: O(n) Space: O(1)
+// ----------------------------------------------------------------------------------
+class Solution {
+    public int longestSubarray(int[] nums) {
+        int n = nums.length;
+        int best = 1;
+        // length of the run just before the current one
+        int prevLen = 0;
+        int start = 0;
+        while (start < n) {
+            // grow the run while it never goes down
+            int end = start;
+            while (end + 1 < n && nums[end] <= nums[end + 1]) end++;
+            int runLen = end - start + 1;
+            // replace a neighbor to extend this run by one
+            best = Math.max(best, Math.min(n, runLen + 1));
+            if (start > 0) {
+                // replace the last number of the previous run?
+                boolean fixLast = prevLen == 1 || nums[start - 2] <= nums[start];
+                // or the first number of this run?
+                boolean fixFirst = runLen == 1 || nums[start - 1] <= nums[start + 1];
+                // either one joins both runs into one
+                if (fixLast || fixFirst) best = Math.max(best, prevLen + runLen);
+            }
+            prevLen = runLen;
+            start = end + 1;
         }
         return best;
     }
