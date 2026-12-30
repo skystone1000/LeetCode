@@ -1,0 +1,3202 @@
+{
+ "problems": {
+  "1": {
+   "title": "Two Sum",
+   "slug": "two-sum",
+   "difficulty": "Easy"
+  },
+  "2": {
+   "title": "Add Two Numbers",
+   "slug": "add-two-numbers",
+   "difficulty": "Medium"
+  },
+  "3": {
+   "title": "Longest Substring Without Repeating Characters",
+   "slug": "longest-substring-without-repeating-characters",
+   "difficulty": "Medium"
+  },
+  "5": {
+   "title": "Longest Palindromic Substring",
+   "slug": "longest-palindromic-substring",
+   "difficulty": "Medium"
+  },
+  "8": {
+   "title": "String to Integer (atoi)",
+   "slug": "string-to-integer-atoi",
+   "difficulty": "Medium"
+  },
+  "11": {
+   "title": "Container With Most Water",
+   "slug": "container-with-most-water",
+   "difficulty": "Medium"
+  },
+  "14": {
+   "title": "Longest Common Prefix",
+   "slug": "longest-common-prefix",
+   "difficulty": "Easy"
+  },
+  "15": {
+   "title": "3Sum",
+   "slug": "3sum",
+   "difficulty": "Medium"
+  },
+  "17": {
+   "title": "Letter Combinations of a Phone Number",
+   "slug": "letter-combinations-of-a-phone-number",
+   "difficulty": "Medium"
+  },
+  "19": {
+   "title": "Remove Nth Node From End of List",
+   "slug": "remove-nth-node-from-end-of-list",
+   "difficulty": "Medium"
+  },
+  "20": {
+   "title": "Valid Parentheses",
+   "slug": "valid-parentheses",
+   "difficulty": "Easy"
+  },
+  "21": {
+   "title": "Merge Two Sorted Lists",
+   "slug": "merge-two-sorted-lists",
+   "difficulty": "Easy"
+  },
+  "23": {
+   "title": "Merge k Sorted Lists",
+   "slug": "merge-k-sorted-lists",
+   "difficulty": "Hard"
+  },
+  "26": {
+   "title": "Remove Duplicates from Sorted Array",
+   "slug": "remove-duplicates-from-sorted-array",
+   "difficulty": "Easy"
+  },
+  "27": {
+   "title": "Remove Element",
+   "slug": "remove-element",
+   "difficulty": "Easy"
+  },
+  "28": {
+   "title": "Find the Index of the First Occurrence in a String",
+   "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+   "difficulty": "Easy"
+  },
+  "31": {
+   "title": "Next Permutation",
+   "slug": "next-permutation",
+   "difficulty": "Medium"
+  },
+  "33": {
+   "title": "Search in Rotated Sorted Array",
+   "slug": "search-in-rotated-sorted-array",
+   "difficulty": "Medium"
+  },
+  "34": {
+   "title": "Find First and Last Position of Element in Sorted Array",
+   "slug": "find-first-and-last-position-of-element-in-sorted-array",
+   "difficulty": "Medium"
+  },
+  "40": {
+   "title": "Combination Sum II",
+   "slug": "combination-sum-ii",
+   "difficulty": "Medium"
+  },
+  "42": {
+   "title": "Trapping Rain Water",
+   "slug": "trapping-rain-water",
+   "difficulty": "Hard"
+  },
+  "44": {
+   "title": "Wildcard Matching",
+   "slug": "wildcard-matching",
+   "difficulty": "Hard"
+  },
+  "45": {
+   "title": "Jump Game II",
+   "slug": "jump-game-ii",
+   "difficulty": "Medium"
+  },
+  "48": {
+   "title": "Rotate Image",
+   "slug": "rotate-image",
+   "difficulty": "Medium"
+  },
+  "49": {
+   "title": "Group Anagrams",
+   "slug": "group-anagrams",
+   "difficulty": "Medium"
+  },
+  "50": {
+   "title": "Pow(x, n)",
+   "slug": "powx-n",
+   "difficulty": "Medium"
+  },
+  "53": {
+   "title": "Maximum Subarray",
+   "slug": "maximum-subarray",
+   "difficulty": "Medium"
+  },
+  "54": {
+   "title": "Spiral Matrix",
+   "slug": "spiral-matrix",
+   "difficulty": "Medium"
+  },
+  "56": {
+   "title": "Merge Intervals",
+   "slug": "merge-intervals",
+   "difficulty": "Medium"
+  },
+  "61": {
+   "title": "Rotate List",
+   "slug": "rotate-list",
+   "difficulty": "Medium"
+  },
+  "62": {
+   "title": "Unique Paths",
+   "slug": "unique-paths",
+   "difficulty": "Medium"
+  },
+  "64": {
+   "title": "Minimum Path Sum",
+   "slug": "minimum-path-sum",
+   "difficulty": "Medium"
+  },
+  "66": {
+   "title": "Plus One",
+   "slug": "plus-one",
+   "difficulty": "Easy"
+  },
+  "67": {
+   "title": "Add Binary",
+   "slug": "add-binary",
+   "difficulty": "Medium"
+  },
+  "69": {
+   "title": "Sqrt(x)",
+   "slug": "sqrtx",
+   "difficulty": "Easy"
+  },
+  "70": {
+   "title": "Climbing Stairs",
+   "slug": "climbing-stairs",
+   "difficulty": "Easy"
+  },
+  "74": {
+   "title": "Search a 2D Matrix",
+   "slug": "search-a-2d-matrix",
+   "difficulty": "Medium"
+  },
+  "76": {
+   "title": "Minimum Window Substring",
+   "slug": "minimum-window-substring",
+   "difficulty": "Hard"
+  },
+  "78": {
+   "title": "Subsets",
+   "slug": "subsets",
+   "difficulty": "Medium"
+  },
+  "79": {
+   "title": "Word Search",
+   "slug": "word-search",
+   "difficulty": "Medium"
+  },
+  "84": {
+   "title": "Largest Rectangle in Histogram",
+   "slug": "largest-rectangle-in-histogram",
+   "difficulty": "Hard"
+  },
+  "85": {
+   "title": "Maximal Rectangle",
+   "slug": "maximal-rectangle",
+   "difficulty": "Hard"
+  },
+  "88": {
+   "title": "Merge Sorted Array",
+   "slug": "merge-sorted-array",
+   "difficulty": "Easy"
+  },
+  "89": {
+   "title": "Gray Code",
+   "slug": "gray-code",
+   "difficulty": "Medium"
+  },
+  "94": {
+   "title": "Binary Tree Inorder Traversal",
+   "slug": "binary-tree-inorder-traversal",
+   "difficulty": "Easy"
+  },
+  "97": {
+   "title": "Interleaving String",
+   "slug": "interleaving-string",
+   "difficulty": "Medium"
+  },
+  "98": {
+   "title": "Validate Binary Search Tree",
+   "slug": "validate-binary-search-tree",
+   "difficulty": "Medium"
+  },
+  "99": {
+   "title": "Recover Binary Search Tree",
+   "slug": "recover-binary-search-tree",
+   "difficulty": "Medium"
+  },
+  "100": {
+   "title": "Same Tree",
+   "slug": "same-tree",
+   "difficulty": "Easy"
+  },
+  "101": {
+   "title": "Symmetric Tree",
+   "slug": "symmetric-tree",
+   "difficulty": "Easy"
+  },
+  "102": {
+   "title": "Binary Tree Level Order Traversal",
+   "slug": "binary-tree-level-order-traversal",
+   "difficulty": "Medium"
+  },
+  "104": {
+   "title": "Maximum Depth of Binary Tree",
+   "slug": "maximum-depth-of-binary-tree",
+   "difficulty": "Easy"
+  },
+  "108": {
+   "title": "Convert Sorted Array to Binary Search Tree",
+   "slug": "convert-sorted-array-to-binary-search-tree",
+   "difficulty": "Easy"
+  },
+  "110": {
+   "title": "Balanced Binary Tree",
+   "slug": "balanced-binary-tree",
+   "difficulty": "Easy"
+  },
+  "112": {
+   "title": "Path Sum",
+   "slug": "path-sum",
+   "difficulty": "Easy"
+  },
+  "113": {
+   "title": "Path Sum II",
+   "slug": "path-sum-ii",
+   "difficulty": "Medium"
+  },
+  "118": {
+   "title": "Pascal's Triangle",
+   "slug": "pascals-triangle",
+   "difficulty": "Easy"
+  },
+  "119": {
+   "title": "Pascal's Triangle II",
+   "slug": "pascals-triangle-ii",
+   "difficulty": "Easy"
+  },
+  "121": {
+   "title": "Best Time to Buy and Sell Stock",
+   "slug": "best-time-to-buy-and-sell-stock",
+   "difficulty": "Easy"
+  },
+  "122": {
+   "title": "Best Time to Buy and Sell Stock II",
+   "slug": "best-time-to-buy-and-sell-stock-ii",
+   "difficulty": "Medium"
+  },
+  "123": {
+   "title": "Best Time to Buy and Sell Stock III",
+   "slug": "best-time-to-buy-and-sell-stock-iii",
+   "difficulty": "Hard"
+  },
+  "126": {
+   "title": "Word Ladder II",
+   "slug": "word-ladder-ii",
+   "difficulty": "Hard"
+  },
+  "127": {
+   "title": "Word Ladder",
+   "slug": "word-ladder",
+   "difficulty": "Hard"
+  },
+  "133": {
+   "title": "Clone Graph",
+   "slug": "clone-graph",
+   "difficulty": "Medium"
+  },
+  "134": {
+   "title": "Gas Station",
+   "slug": "gas-station",
+   "difficulty": "Medium"
+  },
+  "136": {
+   "title": "Single Number",
+   "slug": "single-number",
+   "difficulty": "Easy"
+  },
+  "138": {
+   "title": "Copy List with Random Pointer",
+   "slug": "copy-list-with-random-pointer",
+   "difficulty": "Medium"
+  },
+  "139": {
+   "title": "Word Break",
+   "slug": "word-break",
+   "difficulty": "Medium"
+  },
+  "141": {
+   "title": "Linked List Cycle",
+   "slug": "linked-list-cycle",
+   "difficulty": "Easy"
+  },
+  "142": {
+   "title": "Linked List Cycle II",
+   "slug": "linked-list-cycle-ii",
+   "difficulty": "Medium"
+  },
+  "144": {
+   "title": "Binary Tree Preorder Traversal",
+   "slug": "binary-tree-preorder-traversal",
+   "difficulty": "Easy"
+  },
+  "145": {
+   "title": "Binary Tree Postorder Traversal",
+   "slug": "binary-tree-postorder-traversal",
+   "difficulty": "Easy"
+  },
+  "146": {
+   "title": "LRU Cache",
+   "slug": "lru-cache",
+   "difficulty": "Medium"
+  },
+  "150": {
+   "title": "Evaluate Reverse Polish Notation",
+   "slug": "evaluate-reverse-polish-notation",
+   "difficulty": "Medium"
+  },
+  "151": {
+   "title": "Reverse Words in a String",
+   "slug": "reverse-words-in-a-string",
+   "difficulty": "Medium"
+  },
+  "153": {
+   "title": "Find Minimum in Rotated Sorted Array",
+   "slug": "find-minimum-in-rotated-sorted-array",
+   "difficulty": "Medium"
+  },
+  "155": {
+   "title": "Min Stack",
+   "slug": "min-stack",
+   "difficulty": "Medium"
+  },
+  "160": {
+   "title": "Intersection of Two Linked Lists",
+   "slug": "intersection-of-two-linked-lists",
+   "difficulty": "Easy"
+  },
+  "162": {
+   "title": "Find Peak Element",
+   "slug": "find-peak-element",
+   "difficulty": "Medium"
+  },
+  "167": {
+   "title": "Two Sum II - Input Array Is Sorted",
+   "slug": "two-sum-ii-input-array-is-sorted",
+   "difficulty": "Medium"
+  },
+  "173": {
+   "title": "Binary Search Tree Iterator",
+   "slug": "binary-search-tree-iterator",
+   "difficulty": "Medium"
+  },
+  "186": {
+   "title": "Reverse Words in a String II",
+   "slug": "reverse-words-in-a-string-ii",
+   "difficulty": "Medium"
+  },
+  "188": {
+   "title": "Best Time to Buy and Sell Stock IV",
+   "slug": "best-time-to-buy-and-sell-stock-iv",
+   "difficulty": "Hard"
+  },
+  "189": {
+   "title": "Rotate Array",
+   "slug": "rotate-array",
+   "difficulty": "Medium"
+  },
+  "198": {
+   "title": "House Robber",
+   "slug": "house-robber",
+   "difficulty": "Medium"
+  },
+  "199": {
+   "title": "Binary Tree Right Side View",
+   "slug": "binary-tree-right-side-view",
+   "difficulty": "Medium"
+  },
+  "200": {
+   "title": "Number of Islands",
+   "slug": "number-of-islands",
+   "difficulty": "Medium"
+  },
+  "202": {
+   "title": "Happy Number",
+   "slug": "happy-number",
+   "difficulty": "Easy"
+  },
+  "203": {
+   "title": "Remove Linked List Elements",
+   "slug": "remove-linked-list-elements",
+   "difficulty": "Easy"
+  },
+  "204": {
+   "title": "Count Primes",
+   "slug": "count-primes",
+   "difficulty": "Medium"
+  },
+  "206": {
+   "title": "Reverse Linked List",
+   "slug": "reverse-linked-list",
+   "difficulty": "Easy"
+  },
+  "207": {
+   "title": "Course Schedule",
+   "slug": "course-schedule",
+   "difficulty": "Medium"
+  },
+  "209": {
+   "title": "Minimum Size Subarray Sum",
+   "slug": "minimum-size-subarray-sum",
+   "difficulty": "Medium"
+  },
+  "210": {
+   "title": "Course Schedule II",
+   "slug": "course-schedule-ii",
+   "difficulty": "Medium"
+  },
+  "215": {
+   "title": "Kth Largest Element in an Array",
+   "slug": "kth-largest-element-in-an-array",
+   "difficulty": "Medium"
+  },
+  "217": {
+   "title": "Contains Duplicate",
+   "slug": "contains-duplicate",
+   "difficulty": "Easy"
+  },
+  "220": {
+   "title": "Contains Duplicate III",
+   "slug": "contains-duplicate-iii",
+   "difficulty": "Hard"
+  },
+  "226": {
+   "title": "Invert Binary Tree",
+   "slug": "invert-binary-tree",
+   "difficulty": "Easy"
+  },
+  "231": {
+   "title": "Power of Two",
+   "slug": "power-of-two",
+   "difficulty": "Easy"
+  },
+  "234": {
+   "title": "Palindrome Linked List",
+   "slug": "palindrome-linked-list",
+   "difficulty": "Easy"
+  },
+  "235": {
+   "title": "Lowest Common Ancestor of a Binary Search Tree",
+   "slug": "lowest-common-ancestor-of-a-binary-search-tree",
+   "difficulty": "Medium"
+  },
+  "236": {
+   "title": "Lowest Common Ancestor of a Binary Tree",
+   "slug": "lowest-common-ancestor-of-a-binary-tree",
+   "difficulty": "Medium"
+  },
+  "238": {
+   "title": "Product of Array Except Self",
+   "slug": "product-of-array-except-self",
+   "difficulty": "Medium"
+  },
+  "239": {
+   "title": "Sliding Window Maximum",
+   "slug": "sliding-window-maximum",
+   "difficulty": "Hard"
+  },
+  "240": {
+   "title": "Search a 2D Matrix II",
+   "slug": "search-a-2d-matrix-ii",
+   "difficulty": "Medium"
+  },
+  "242": {
+   "title": "Valid Anagram",
+   "slug": "valid-anagram",
+   "difficulty": "Easy"
+  },
+  "253": {
+   "title": "Meeting Rooms II",
+   "slug": "meeting-rooms-ii",
+   "difficulty": "Medium"
+  },
+  "257": {
+   "title": "Binary Tree Paths",
+   "slug": "binary-tree-paths",
+   "difficulty": "Easy"
+  },
+  "268": {
+   "title": "Missing Number",
+   "slug": "missing-number",
+   "difficulty": "Easy"
+  },
+  "278": {
+   "title": "First Bad Version",
+   "slug": "first-bad-version",
+   "difficulty": "Easy"
+  },
+  "279": {
+   "title": "Perfect Squares",
+   "slug": "perfect-squares",
+   "difficulty": "Medium"
+  },
+  "283": {
+   "title": "Move Zeroes",
+   "slug": "move-zeroes",
+   "difficulty": "Easy"
+  },
+  "286": {
+   "title": "Walls and Gates",
+   "slug": "walls-and-gates",
+   "difficulty": "Medium"
+  },
+  "297": {
+   "title": "Serialize and Deserialize Binary Tree",
+   "slug": "serialize-and-deserialize-binary-tree",
+   "difficulty": "Hard"
+  },
+  "322": {
+   "title": "Coin Change",
+   "slug": "coin-change",
+   "difficulty": "Medium"
+  },
+  "328": {
+   "title": "Odd Even Linked List",
+   "slug": "odd-even-linked-list",
+   "difficulty": "Medium"
+  },
+  "332": {
+   "title": "Reconstruct Itinerary",
+   "slug": "reconstruct-itinerary",
+   "difficulty": "Hard"
+  },
+  "344": {
+   "title": "Reverse String",
+   "slug": "reverse-string",
+   "difficulty": "Easy"
+  },
+  "345": {
+   "title": "Reverse Vowels of a String",
+   "slug": "reverse-vowels-of-a-string",
+   "difficulty": "Easy"
+  },
+  "349": {
+   "title": "Intersection of Two Arrays",
+   "slug": "intersection-of-two-arrays",
+   "difficulty": "Easy"
+  },
+  "355": {
+   "title": "Design Twitter",
+   "slug": "design-twitter",
+   "difficulty": "Medium"
+  },
+  "363": {
+   "title": "Max Sum of Rectangle No Larger Than K",
+   "slug": "max-sum-of-rectangle-no-larger-than-k",
+   "difficulty": "Hard"
+  },
+  "367": {
+   "title": "Valid Perfect Square",
+   "slug": "valid-perfect-square",
+   "difficulty": "Easy"
+  },
+  "374": {
+   "title": "Guess Number Higher or Lower",
+   "slug": "guess-number-higher-or-lower",
+   "difficulty": "Easy"
+  },
+  "380": {
+   "title": "Insert Delete GetRandom O(1)",
+   "slug": "insert-delete-getrandom-o1",
+   "difficulty": "Medium"
+  },
+  "384": {
+   "title": "Shuffle an Array",
+   "slug": "shuffle-an-array",
+   "difficulty": "Medium"
+  },
+  "387": {
+   "title": "First Unique Character in a String",
+   "slug": "first-unique-character-in-a-string",
+   "difficulty": "Easy"
+  },
+  "390": {
+   "title": "Elimination Game",
+   "slug": "elimination-game",
+   "difficulty": "Medium"
+  },
+  "396": {
+   "title": "Rotate Function",
+   "slug": "rotate-function",
+   "difficulty": "Medium"
+  },
+  "403": {
+   "title": "Frog Jump",
+   "slug": "frog-jump",
+   "difficulty": "Hard"
+  },
+  "414": {
+   "title": "Third Maximum Number",
+   "slug": "third-maximum-number",
+   "difficulty": "Easy"
+  },
+  "415": {
+   "title": "Add Strings",
+   "slug": "add-strings",
+   "difficulty": "Easy"
+  },
+  "430": {
+   "title": "Flatten a Multilevel Doubly Linked List",
+   "slug": "flatten-a-multilevel-doubly-linked-list",
+   "difficulty": "Medium"
+  },
+  "443": {
+   "title": "String Compression",
+   "slug": "string-compression",
+   "difficulty": "Medium"
+  },
+  "448": {
+   "title": "Find All Numbers Disappeared in an Array",
+   "slug": "find-all-numbers-disappeared-in-an-array",
+   "difficulty": "Easy"
+  },
+  "450": {
+   "title": "Delete Node in a BST",
+   "slug": "delete-node-in-a-bst",
+   "difficulty": "Medium"
+  },
+  "485": {
+   "title": "Max Consecutive Ones",
+   "slug": "max-consecutive-ones",
+   "difficulty": "Easy"
+  },
+  "498": {
+   "title": "Diagonal Traverse",
+   "slug": "diagonal-traverse",
+   "difficulty": "Medium"
+  },
+  "543": {
+   "title": "Diameter of Binary Tree",
+   "slug": "diameter-of-binary-tree",
+   "difficulty": "Easy"
+  },
+  "545": {
+   "title": "Boundary of Binary Tree",
+   "slug": "boundary-of-binary-tree",
+   "difficulty": "Medium"
+  },
+  "547": {
+   "title": "Number of Provinces",
+   "slug": "number-of-provinces",
+   "difficulty": "Medium"
+  },
+  "557": {
+   "title": "Reverse Words in a String III",
+   "slug": "reverse-words-in-a-string-iii",
+   "difficulty": "Easy"
+  },
+  "560": {
+   "title": "Subarray Sum Equals K",
+   "slug": "subarray-sum-equals-k",
+   "difficulty": "Medium"
+  },
+  "561": {
+   "title": "Array Partition",
+   "slug": "array-partition",
+   "difficulty": "Easy"
+  },
+  "572": {
+   "title": "Subtree of Another Tree",
+   "slug": "subtree-of-another-tree",
+   "difficulty": "Easy"
+  },
+  "622": {
+   "title": "Design Circular Queue",
+   "slug": "design-circular-queue",
+   "difficulty": "Medium"
+  },
+  "653": {
+   "title": "Two Sum IV - Input is a BST",
+   "slug": "two-sum-iv-input-is-a-bst",
+   "difficulty": "Easy"
+  },
+  "657": {
+   "title": "Robot Return to Origin",
+   "slug": "robot-return-to-origin",
+   "difficulty": "Easy"
+  },
+  "658": {
+   "title": "Find K Closest Elements",
+   "slug": "find-k-closest-elements",
+   "difficulty": "Medium"
+  },
+  "662": {
+   "title": "Maximum Width of Binary Tree",
+   "slug": "maximum-width-of-binary-tree",
+   "difficulty": "Medium"
+  },
+  "669": {
+   "title": "Trim a Binary Search Tree",
+   "slug": "trim-a-binary-search-tree",
+   "difficulty": "Medium"
+  },
+  "684": {
+   "title": "Redundant Connection",
+   "slug": "redundant-connection",
+   "difficulty": "Medium"
+  },
+  "688": {
+   "title": "Knight Probability in Chessboard",
+   "slug": "knight-probability-in-chessboard",
+   "difficulty": "Medium"
+  },
+  "695": {
+   "title": "Max Area of Island",
+   "slug": "max-area-of-island",
+   "difficulty": "Medium"
+  },
+  "700": {
+   "title": "Search in a Binary Search Tree",
+   "slug": "search-in-a-binary-search-tree",
+   "difficulty": "Easy"
+  },
+  "701": {
+   "title": "Insert into a Binary Search Tree",
+   "slug": "insert-into-a-binary-search-tree",
+   "difficulty": "Medium"
+  },
+  "703": {
+   "title": "Kth Largest Element in a Stream",
+   "slug": "kth-largest-element-in-a-stream",
+   "difficulty": "Easy"
+  },
+  "704": {
+   "title": "Binary Search",
+   "slug": "binary-search",
+   "difficulty": "Easy"
+  },
+  "705": {
+   "title": "Design HashSet",
+   "slug": "design-hashset",
+   "difficulty": "Easy"
+  },
+  "706": {
+   "title": "Design HashMap",
+   "slug": "design-hashmap",
+   "difficulty": "Easy"
+  },
+  "707": {
+   "title": "Design Linked List",
+   "slug": "design-linked-list",
+   "difficulty": "Medium"
+  },
+  "721": {
+   "title": "Accounts Merge",
+   "slug": "accounts-merge",
+   "difficulty": "Medium"
+  },
+  "724": {
+   "title": "Find Pivot Index",
+   "slug": "find-pivot-index",
+   "difficulty": "Easy"
+  },
+  "733": {
+   "title": "Flood Fill",
+   "slug": "flood-fill",
+   "difficulty": "Easy"
+  },
+  "735": {
+   "title": "Asteroid Collision",
+   "slug": "asteroid-collision",
+   "difficulty": "Medium"
+  },
+  "739": {
+   "title": "Daily Temperatures",
+   "slug": "daily-temperatures",
+   "difficulty": "Medium"
+  },
+  "747": {
+   "title": "Largest Number At Least Twice of Others",
+   "slug": "largest-number-at-least-twice-of-others",
+   "difficulty": "Easy"
+  },
+  "752": {
+   "title": "Open the Lock",
+   "slug": "open-the-lock",
+   "difficulty": "Medium"
+  },
+  "763": {
+   "title": "Partition Labels",
+   "slug": "partition-labels",
+   "difficulty": "Medium"
+  },
+  "767": {
+   "title": "Reorganize String",
+   "slug": "reorganize-string",
+   "difficulty": "Medium"
+  },
+  "771": {
+   "title": "Jewels and Stones",
+   "slug": "jewels-and-stones",
+   "difficulty": "Easy"
+  },
+  "787": {
+   "title": "Cheapest Flights Within K Stops",
+   "slug": "cheapest-flights-within-k-stops",
+   "difficulty": "Medium"
+  },
+  "819": {
+   "title": "Most Common Word",
+   "slug": "most-common-word",
+   "difficulty": "Easy"
+  },
+  "832": {
+   "title": "Flipping an Image",
+   "slug": "flipping-an-image",
+   "difficulty": "Easy"
+  },
+  "886": {
+   "title": "Possible Bipartition",
+   "slug": "possible-bipartition",
+   "difficulty": "Medium"
+  },
+  "905": {
+   "title": "Sort Array By Parity",
+   "slug": "sort-array-by-parity",
+   "difficulty": "Easy"
+  },
+  "922": {
+   "title": "Sort Array By Parity II",
+   "slug": "sort-array-by-parity-ii",
+   "difficulty": "Easy"
+  },
+  "929": {
+   "title": "Unique Email Addresses",
+   "slug": "unique-email-addresses",
+   "difficulty": "Easy"
+  },
+  "938": {
+   "title": "Range Sum of BST",
+   "slug": "range-sum-of-bst",
+   "difficulty": "Easy"
+  },
+  "941": {
+   "title": "Valid Mountain Array",
+   "slug": "valid-mountain-array",
+   "difficulty": "Easy"
+  },
+  "947": {
+   "title": "Most Stones Removed with Same Row or Column",
+   "slug": "most-stones-removed-with-same-row-or-column",
+   "difficulty": "Medium"
+  },
+  "973": {
+   "title": "K Closest Points to Origin",
+   "slug": "k-closest-points-to-origin",
+   "difficulty": "Medium"
+  },
+  "977": {
+   "title": "Squares of a Sorted Array",
+   "slug": "squares-of-a-sorted-array",
+   "difficulty": "Easy"
+  },
+  "987": {
+   "title": "Vertical Order Traversal of a Binary Tree",
+   "slug": "vertical-order-traversal-of-a-binary-tree",
+   "difficulty": "Hard"
+  },
+  "990": {
+   "title": "Satisfiability of Equality Equations",
+   "slug": "satisfiability-of-equality-equations",
+   "difficulty": "Medium"
+  },
+  "1004": {
+   "title": "Max Consecutive Ones III",
+   "slug": "max-consecutive-ones-iii",
+   "difficulty": "Medium"
+  },
+  "1007": {
+   "title": "Minimum Domino Rotations For Equal Row",
+   "slug": "minimum-domino-rotations-for-equal-row",
+   "difficulty": "Medium"
+  },
+  "1046": {
+   "title": "Last Stone Weight",
+   "slug": "last-stone-weight",
+   "difficulty": "Easy"
+  },
+  "1051": {
+   "title": "Height Checker",
+   "slug": "height-checker",
+   "difficulty": "Easy"
+  },
+  "1089": {
+   "title": "Duplicate Zeros",
+   "slug": "duplicate-zeros",
+   "difficulty": "Easy"
+  },
+  "1119": {
+   "title": "Remove Vowels from a String",
+   "slug": "remove-vowels-from-a-string",
+   "difficulty": "Easy"
+  },
+  "1167": {
+   "title": "Minimum Cost to Connect Sticks",
+   "slug": "minimum-cost-to-connect-sticks",
+   "difficulty": "Medium"
+  },
+  "1252": {
+   "title": "Cells with Odd Values in a Matrix",
+   "slug": "cells-with-odd-values-in-a-matrix",
+   "difficulty": "Easy"
+  },
+  "1266": {
+   "title": "Minimum Time Visiting All Points",
+   "slug": "minimum-time-visiting-all-points",
+   "difficulty": "Easy"
+  },
+  "1295": {
+   "title": "Find Numbers with Even Number of Digits",
+   "slug": "find-numbers-with-even-number-of-digits",
+   "difficulty": "Easy"
+  },
+  "1299": {
+   "title": "Replace Elements with Greatest Element on Right Side",
+   "slug": "replace-elements-with-greatest-element-on-right-side",
+   "difficulty": "Easy"
+  },
+  "1304": {
+   "title": "Find N Unique Integers Sum up to Zero",
+   "slug": "find-n-unique-integers-sum-up-to-zero",
+   "difficulty": "Easy"
+  },
+  "1313": {
+   "title": "Decompress Run-Length Encoded List",
+   "slug": "decompress-run-length-encoded-list",
+   "difficulty": "Easy"
+  },
+  "1319": {
+   "title": "Number of Operations to Make Network Connected",
+   "slug": "number-of-operations-to-make-network-connected",
+   "difficulty": "Medium"
+  },
+  "1337": {
+   "title": "The K Weakest Rows in a Matrix",
+   "slug": "the-k-weakest-rows-in-a-matrix",
+   "difficulty": "Easy"
+  },
+  "1346": {
+   "title": "Check If N and Its Double Exist",
+   "slug": "check-if-n-and-its-double-exist",
+   "difficulty": "Easy"
+  },
+  "1351": {
+   "title": "Count Negative Numbers in a Sorted Matrix",
+   "slug": "count-negative-numbers-in-a-sorted-matrix",
+   "difficulty": "Easy"
+  },
+  "1365": {
+   "title": "How Many Numbers Are Smaller Than the Current Number",
+   "slug": "how-many-numbers-are-smaller-than-the-current-number",
+   "difficulty": "Easy"
+  },
+  "1380": {
+   "title": "Lucky Numbers in a Matrix",
+   "slug": "lucky-numbers-in-a-matrix",
+   "difficulty": "Easy"
+  },
+  "1389": {
+   "title": "Create Target Array in the Given Order",
+   "slug": "create-target-array-in-the-given-order",
+   "difficulty": "Easy"
+  },
+  "1460": {
+   "title": "Make Two Arrays Equal by Reversing Subarrays",
+   "slug": "make-two-arrays-equal-by-reversing-subarrays",
+   "difficulty": "Easy"
+  },
+  "1491": {
+   "title": "Average Salary Excluding the Minimum and Maximum Salary",
+   "slug": "average-salary-excluding-the-minimum-and-maximum-salary",
+   "difficulty": "Easy"
+  },
+  "1534": {
+   "title": "Count Good Triplets",
+   "slug": "count-good-triplets",
+   "difficulty": "Easy"
+  }
+ },
+ "lists": [
+  {
+   "slug": "arrays",
+   "title": "Arrays",
+   "sources": [],
+   "sections": [
+    {
+     "heading": "Introduction",
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        485
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        1295
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        977
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Inserting Items into an Array",
+     "entries": [
+      {
+       "n": "4",
+       "ids": [
+        1089
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        88
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Deleting Items from an Array",
+     "entries": [
+      {
+       "n": "6",
+       "ids": [
+        27
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        26
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Searching for Items in an Array",
+     "entries": [
+      {
+       "n": "8",
+       "ids": [
+        1346
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        941
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "In-Place Operations",
+     "entries": [
+      {
+       "n": "10",
+       "ids": [
+        1299
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        283
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        905
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Conclusion",
+     "entries": [
+      {
+       "n": "15",
+       "ids": [
+        1051
+       ]
+      },
+      {
+       "n": "16",
+       "ids": [
+        414
+       ]
+      },
+      {
+       "n": "17",
+       "ids": [
+        448
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "arrays-and-strings",
+   "title": "Arrays and Strings",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        724
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        747
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        66
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        498
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        54
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        118
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        67
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        28
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        14
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        344
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        561
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        167
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        27
+       ]
+      },
+      {
+       "n": "14",
+       "ids": [
+        485
+       ]
+      },
+      {
+       "n": "15",
+       "ids": [
+        209
+       ]
+      },
+      {
+       "n": "16",
+       "ids": [
+        189
+       ]
+      },
+      {
+       "n": "17",
+       "ids": [
+        119
+       ]
+      },
+      {
+       "n": "18",
+       "ids": [
+        151
+       ]
+      },
+      {
+       "n": "19",
+       "ids": [
+        557
+       ]
+      },
+      {
+       "n": "20",
+       "ids": [
+        26
+       ]
+      },
+      {
+       "n": "21",
+       "ids": [
+        283
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "queue-and-stack",
+   "title": "Queue and Stack",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        622
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        200
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        752
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        279
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        155
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        20
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        739
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "linked-list",
+   "title": "Linked List",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        707
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        141
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        142
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        160
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        19
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        206
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        203
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        328
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        234
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        707
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        21
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        2
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        430
+       ]
+      },
+      {
+       "n": "15",
+       "ids": [
+        138
+       ]
+      },
+      {
+       "n": "16",
+       "ids": [
+        61
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "binary-tree",
+   "title": "Binary Tree",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        144
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        94
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        145
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        102
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        104
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        101
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "binary-search-tree",
+   "title": "Binary Search Tree",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        98
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        173
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        700
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        701
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        450
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        703
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        235
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        220
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        110
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        108
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "binary-search",
+   "title": "Binary Search",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        704
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        69
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        374
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        33
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        278
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        162
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        153
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        34
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        658
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        162
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        50
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        367
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "hash-table",
+   "title": "Hash Table",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        705
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        706
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        217
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        136
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        349
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        202
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        1
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "graphs",
+   "title": "Graphs",
+   "sources": [
+    "https://www.youtube.com/playlist?list=PLEJXowNB4kPzByLnnFYNSCoqtFz0VKLk5",
+    "https://leetcode.com/tag/graph/discuss/655708/Graph-For-Beginners-Problems-or-Pattern-or-Sample-Solutions"
+   ],
+   "sections": [
+    {
+     "heading": "TechDose",
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        200
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        886
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        207
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        787
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        332
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        133
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        210
+       ]
+      }
+     ]
+    },
+    {
+     "heading": "Union Find",
+     "entries": [
+      {
+       "n": "8",
+       "ids": [
+        547
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        684
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        947
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        1319
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        990
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        721
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "extra-arrays",
+   "title": "Extra Array Problems",
+   "sources": [],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        1365
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        1313
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        1389
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        1534
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        1266
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        1252
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        832
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        1351
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        1304
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        1460
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        1380
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        1491
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        922
+       ]
+      },
+      {
+       "n": "14",
+       "ids": [
+        1337
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "amazon-list-1",
+   "title": "Amazon: List 1 (Blogspot)",
+   "sources": [
+    "https://techyield.blogspot.com/2019/07/amazon-list-of-leetcode-questions.html"
+   ],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        1
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        146
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        200
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        5
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        236
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        2
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        127
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        206
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        297
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        20
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        17
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        138
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        3
+       ]
+      },
+      {
+       "n": "14",
+       "ids": [
+        42
+       ]
+      },
+      {
+       "n": "15",
+       "ids": [
+        155
+       ]
+      },
+      {
+       "n": "16",
+       "ids": [
+        235
+       ]
+      },
+      {
+       "n": "17",
+       "ids": [
+        48
+       ]
+      },
+      {
+       "n": "18",
+       "ids": [
+        121
+       ]
+      },
+      {
+       "n": "19",
+       "ids": [
+        98
+       ]
+      },
+      {
+       "n": "20",
+       "ids": [
+        139
+       ]
+      },
+      {
+       "n": "21",
+       "ids": [
+        141
+       ]
+      },
+      {
+       "n": "22",
+       "ids": [
+        49
+       ]
+      },
+      {
+       "n": "23",
+       "ids": [
+        15
+       ]
+      },
+      {
+       "n": "24",
+       "ids": [
+        238
+       ]
+      },
+      {
+       "n": "25",
+       "ids": [
+        242
+       ]
+      },
+      {
+       "n": "26",
+       "ids": [
+        239
+       ]
+      },
+      {
+       "n": "27",
+       "ids": [
+        240
+       ]
+      },
+      {
+       "n": "28",
+       "ids": [
+        21
+       ]
+      },
+      {
+       "n": "29",
+       "ids": [
+        23
+       ]
+      },
+      {
+       "n": "30",
+       "ids": [
+        126
+       ]
+      },
+      {
+       "n": "31",
+       "ids": [
+        215
+       ]
+      },
+      {
+       "n": "32",
+       "ids": [
+        234
+       ]
+      },
+      {
+       "n": "33",
+       "ids": [
+        160
+       ]
+      },
+      {
+       "n": "34",
+       "ids": [
+        78
+       ]
+      },
+      {
+       "n": "35",
+       "ids": [
+        8
+       ]
+      },
+      {
+       "n": "36",
+       "ids": [
+        387
+       ]
+      },
+      {
+       "n": "37",
+       "ids": [
+        102
+       ]
+      },
+      {
+       "n": "38",
+       "ids": [
+        204
+       ]
+      },
+      {
+       "n": "39",
+       "ids": [
+        89
+       ]
+      },
+      {
+       "n": "40",
+       "ids": [
+        167
+       ]
+      },
+      {
+       "n": "41",
+       "ids": [
+        380
+       ]
+      },
+      {
+       "n": "42",
+       "ids": [
+        199
+       ]
+      },
+      {
+       "n": "43",
+       "ids": [
+        355
+       ]
+      },
+      {
+       "n": "44",
+       "ids": [
+        186
+       ]
+      },
+      {
+       "n": "45",
+       "ids": [
+        396
+       ]
+      }
+     ]
+    }
+   ],
+   "file": "Amazon Question - Blogspot List 1 Java Solution.java"
+  },
+  {
+   "slug": "amazon-list-2",
+   "title": "Amazon: List 2 (Kevin Naut playlist)",
+   "sources": [
+    "https://www.youtube.com/playlist?list=PLi9RQVmJD2fZgRyOunLyt94uVbJL43pZ_"
+   ],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1",
+       "ids": [
+        387
+       ]
+      },
+      {
+       "n": "2",
+       "ids": [
+        136
+       ]
+      },
+      {
+       "n": "3",
+       "ids": [
+        231
+       ]
+      },
+      {
+       "n": "4",
+       "ids": [
+        657
+       ]
+      },
+      {
+       "n": "5",
+       "ids": [
+        268
+       ]
+      },
+      {
+       "n": "6",
+       "ids": [
+        122
+       ]
+      },
+      {
+       "n": "7",
+       "ids": [
+        112
+       ]
+      },
+      {
+       "n": "8",
+       "ids": [
+        27
+       ]
+      },
+      {
+       "n": "9",
+       "ids": [
+        70
+       ]
+      },
+      {
+       "n": "10",
+       "ids": [
+        17
+       ]
+      },
+      {
+       "n": "11",
+       "ids": [
+        235
+       ]
+      },
+      {
+       "n": "12",
+       "ids": [
+        771
+       ]
+      },
+      {
+       "n": "13",
+       "ids": [
+        11
+       ]
+      },
+      {
+       "n": "14",
+       "ids": [
+        733
+       ]
+      },
+      {
+       "n": "15",
+       "ids": [
+        206
+       ]
+      },
+      {
+       "n": "16",
+       "ids": [
+        819
+       ]
+      },
+      {
+       "n": "17",
+       "ids": [
+        929
+       ]
+      },
+      {
+       "n": "18",
+       "ids": [
+        253
+       ]
+      },
+      {
+       "n": "19",
+       "ids": [
+        973
+       ]
+      },
+      {
+       "n": "20",
+       "ids": [
+        695
+       ]
+      },
+      {
+       "n": "21",
+       "ids": [
+        403
+       ]
+      },
+      {
+       "n": "22",
+       "ids": [
+        23
+       ]
+      },
+      {
+       "n": "23",
+       "ids": [
+        49
+       ]
+      },
+      {
+       "n": "24",
+       "ids": [
+        62
+       ]
+      },
+      {
+       "n": "25",
+       "ids": [
+        198
+       ]
+      },
+      {
+       "n": "26",
+       "ids": [
+        113
+       ]
+      },
+      {
+       "n": "27",
+       "ids": [
+        100
+       ]
+      },
+      {
+       "n": "28",
+       "ids": [
+        104
+       ]
+      },
+      {
+       "n": "29",
+       "ids": [
+        101
+       ]
+      },
+      {
+       "n": "30",
+       "ids": [
+        286
+       ]
+      },
+      {
+       "n": "31",
+       "ids": [
+        905
+       ]
+      },
+      {
+       "n": "32",
+       "ids": [
+        40
+       ]
+      },
+      {
+       "n": "33",
+       "ids": [
+        79
+       ]
+      },
+      {
+       "n": "34",
+       "ids": [
+        763
+       ]
+      },
+      {
+       "n": "35",
+       "ids": [
+        14
+       ]
+      },
+      {
+       "n": "36",
+       "ids": [
+        78
+       ]
+      },
+      {
+       "n": "37",
+       "ids": [
+        21
+       ]
+      },
+      {
+       "n": "38",
+       "ids": [
+        322
+       ]
+      },
+      {
+       "n": "39",
+       "ids": [
+        199
+       ]
+      },
+      {
+       "n": "40",
+       "ids": [
+        1119
+       ]
+      },
+      {
+       "n": "41",
+       "ids": [
+        64
+       ]
+      },
+      {
+       "n": "42",
+       "ids": [
+        257
+       ]
+      },
+      {
+       "n": "43",
+       "ids": [
+        345
+       ]
+      },
+      {
+       "n": "44",
+       "ids": [
+        160
+       ]
+      },
+      {
+       "n": "45",
+       "ids": [
+        938
+       ]
+      },
+      {
+       "n": "46",
+       "ids": [
+        1046
+       ]
+      },
+      {
+       "n": "47",
+       "text": "Same question as List 3, 2.4",
+       "ids": [
+        1167
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes-1587115620/1"
+       ]
+      },
+      {
+       "n": "48",
+       "ids": [
+        415
+       ]
+      },
+      {
+       "n": "49",
+       "ids": [
+        98
+       ]
+      },
+      {
+       "n": "50",
+       "ids": [
+        1007
+       ]
+      },
+      {
+       "n": "51",
+       "ids": [
+        767
+       ]
+      },
+      {
+       "n": "52",
+       "ids": [
+        735
+       ]
+      },
+      {
+       "n": "53",
+       "ids": [
+        572
+       ]
+      },
+      {
+       "n": "54",
+       "ids": [
+        443
+       ]
+      },
+      {
+       "n": "55",
+       "ids": [
+        56
+       ]
+      }
+     ]
+    }
+   ],
+   "file": "Amazon Question - Kevin Naut List 2 Java Solution.java"
+  },
+  {
+   "slug": "amazon-list-3",
+   "title": "Amazon: List 3 (GFG interview experiences)",
+   "sources": [
+    "https://docs.google.com/document/d/1vcuMefKIDTWfu_gl_89ozUbQpXYEsIgzTVHJzZqZscs/edit"
+   ],
+   "sections": [
+    {
+     "entries": [
+      {
+       "n": "1.1",
+       "text": "Overlapping Intervals",
+       "ids": [
+        56
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/overlapping-intervals4919/1"
+       ]
+      },
+      {
+       "n": "1.2",
+       "text": "Josephus problem",
+       "ids": [
+        390
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/josephus-problem/1"
+       ]
+      },
+      {
+       "n": "1.3",
+       "text": "Maximum Rectangular Area in a Histogram",
+       "ids": [
+        84
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram/0"
+       ]
+      },
+      {
+       "n": "1.4",
+       "text": "Boundary Traversal of binary tree",
+       "ids": [
+        545
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/boundary-traversal-of-binary-tree/1"
+       ]
+      },
+      {
+       "n": "1.5",
+       "text": "Maximum sum Rectangle",
+       "ids": [
+        85,
+        363
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/maximum-sum-rectangle/0"
+       ]
+      },
+      {
+       "n": "1.6",
+       "ids": [
+        987
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/vertical-sum-in-a-given-binary-tree/"
+       ]
+      },
+      {
+       "n": "1.7",
+       "text": "Serialize and Deserialize a Binary Tree",
+       "ids": [
+        297
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/serialize-and-deserialize-a-binary-tree/1"
+       ]
+      },
+      {
+       "n": "1.8",
+       "text": "Interleaved Strings",
+       "ids": [
+        97
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/interleaved-strings/1"
+       ]
+      },
+      {
+       "n": "1.9",
+       "text": "Probability of Knight",
+       "ids": [
+        688
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/probability-of-knight/0"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "2.1",
+       "text": "Find the Next Greater Element",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/next-larger-element/0"
+       ]
+      },
+      {
+       "n": "2.2",
+       "text": "Mirror Tree",
+       "ids": [
+        226
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/mirror-tree/1"
+       ]
+      },
+      {
+       "n": "2.3",
+       "text": "Similar to first but dont know"
+      },
+      {
+       "n": "2.4",
+       "text": "Minimum Cost of ropes",
+       "ids": [
+        1167
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/minimum-cost-of-ropes/0"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "3.1",
+       "text": "Given an array of numbers, arrange them in an alternate fashion such that every number is followed by a number of opposite sign. Also the order was to be maintained. If the count of negative numbers is more keep the extra at last in array and same for positive numbers."
+      },
+      {
+       "n": "3.2",
+       "text": "String of characters as arranged in a cellphone Print all combinations for given number of digits(k) in lexicographical order. (See 11.2 ) Possible words from Phone digits",
+       "ids": [
+        17
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/possible-words-from-phone-digits/0"
+       ]
+      },
+      {
+       "n": "3.3",
+       "text": "Design a shuffle function which would play songs randomly in your device (unique song_id) and code it. (Look 9.6)"
+      },
+      {
+       "n": "3.4",
+       "text": "Add two linked lists.",
+       "ids": [
+        2
+       ]
+      },
+      {
+       "n": "3.5",
+       "text": "largest subtree which is binary search tree in a given Binary Tree."
+      },
+      {
+       "n": "3.6",
+       "ids": [
+        138
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "4.1",
+       "text": "Maximize Number of 1's",
+       "ids": [
+        1004
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/maximize-number-of-1s0905/1"
+       ]
+      },
+      {
+       "n": "4.2",
+       "text": "Circular tour",
+       "ids": [
+        134
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/circular-tour/1"
+       ]
+      },
+      {
+       "n": "4.3",
+       "text": "Position of rightmost set bit",
+       "links": [
+        "https://www.geeksforgeeks.org/position-of-rightmost-set-bit/",
+        "https://www.youtube.com/watch?v=Ztt-VtNyqL8"
+       ]
+      },
+      {
+       "n": "4.4",
+       "text": "Binary Tree Insertion and deletion"
+      },
+      {
+       "n": "4.5",
+       "text": "Add two numbers represented by linked lists",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1"
+       ]
+      },
+      {
+       "n": "4.6",
+       "text": "Search in a matrix",
+       "ids": [
+        74
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/search-in-a-matrix17201720/1"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "6.1",
+       "text": "GCD of more than two (or array) numbers",
+       "links": [
+        "https://www.geeksforgeeks.org/gcd-two-array-numbers/"
+       ]
+      },
+      {
+       "n": "6.2",
+       "text": "Largest Sum Contiguous Subarray",
+       "ids": [
+        53
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/largest-sum-contiguous-subarray/"
+       ]
+      },
+      {
+       "n": "6.3",
+       "text": "Find next greater number with same set of digits",
+       "ids": [
+        31
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/find-next-greater-number-set-digits/"
+       ]
+      },
+      {
+       "n": "6.4",
+       "text": "Sliding Window Maximum (Maximum of all subarrays of size k)",
+       "ids": [
+        239
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/sliding-window-maximum-maximum-of-all-subarrays-of-size-k/"
+       ]
+      },
+      {
+       "n": "6.5",
+       "text": "Iterative Postorder Traversal | Set 2 (Using One Stack)",
+       "ids": [
+        145
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/iterative-postorder-traversal-using-stack/"
+       ]
+      },
+      {
+       "n": "6.6",
+       "text": "You are at the beginning of the array, you can either take 1 jump or arr[i] jumps at each step, you have to return the minimum number of steps to reach the end of the array. {DP} Minimum number of jumps",
+       "ids": [
+        45
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps-1587115620/1"
+       ]
+      },
+      {
+       "n": "6.7",
+       "text": "Given a string, find its first non-repeating character",
+       "ids": [
+        387
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/given-a-string-find-its-first-non-repeating-character/"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "7.1",
+       "text": "Tree Traversal Spiral Order",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/level-order-traversal-in-spiral-form/1",
+        "https://www.youtube.com/watch?v=vjt5Y6-1KsQ"
+       ]
+      },
+      {
+       "n": "7.2",
+       "text": "each cell has positive or negative numbers. Starting from the top left cell, reach the bottom-right cell with an optimum path such that maximum positive sum is received.",
+       "ids": [
+        64,
+        62
+       ]
+      },
+      {
+       "n": "7.3",
+       "text": "BST, initially two nodes are swapped. Now correct the BST. -",
+       "ids": [
+        99
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/fix-two-swapped-nodes-of-bst/"
+       ]
+      },
+      {
+       "n": "7.4",
+       "ids": [
+        268
+       ]
+      },
+      {
+       "n": "7.5",
+       "text": "Design a data structure that supports insert, delete, search and getRandom in constant time",
+       "ids": [
+        380
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/design-a-data-structure-that-supports-insert-delete-search-and-getrandom-in-constant-time/"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "9.1",
+       "text": "Reach a given score",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/reach-a-given-score-1587115621/1"
+       ]
+      },
+      {
+       "n": "9.2",
+       "text": "Smallest distinct window",
+       "ids": [
+        76
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/smallest-distant-window/0"
+       ]
+      },
+      {
+       "n": "9.3",
+       "text": "Problem 1"
+      },
+      {
+       "n": "9.4",
+       "text": "problem 2"
+      },
+      {
+       "n": "9.5",
+       "text": "Minimum number of jumps - (Look 6.6)",
+       "ids": [
+        45
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/minimum-number-of-jumps/0"
+       ]
+      },
+      {
+       "n": "9.6",
+       "text": "Shuffle a given array using Fisher–Yates shuffle Algorithm",
+       "ids": [
+        384
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/shuffle-a-given-array-using-fisher-yates-shuffle-algorithm/"
+       ]
+      },
+      {
+       "n": "9.7",
+       "text": "Next Permutation (Look 6.3)",
+       "ids": [
+        31
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/next-permutation/0"
+       ]
+      },
+      {
+       "n": "9.8",
+       "text": "Wildcard Pattern Matching",
+       "ids": [
+        44
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/wildcard-pattern-matching/1"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "10.1",
+       "text": "Next Permutation (Look 6.3)",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/next-permutation/0"
+       ]
+      },
+      {
+       "n": "10.2",
+       "text": "Evaluation of Postfix Expression",
+       "ids": [
+        150
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/evaluation-of-postfix-expression/0",
+        "https://www.youtube.com/watch?v=qN8LPIcY6K4"
+       ]
+      },
+      {
+       "n": "10.3",
+       "text": "Diagonal Traversal of Binary Tree",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/diagonal-traversal-of-binary-tree/1"
+       ]
+      },
+      {
+       "n": "10.4",
+       "text": "Subarray with 0 sum",
+       "ids": [
+        560
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/subarray-with-0-sum-1587115621/1"
+       ]
+      },
+      {
+       "n": "10.5",
+       "text": "Key Pair",
+       "ids": [
+        1
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/key-pair/0"
+       ]
+      },
+      {
+       "n": "10.6",
+       "text": "Find a pair with given target in BST",
+       "ids": [
+        653
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/find-a-pair-with-given-target-in-bst/1"
+       ]
+      },
+      {
+       "n": "10.7",
+       "text": "Maximum Width of Tree",
+       "ids": [
+        662
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/maximum-width-of-tree/1"
+       ]
+      },
+      {
+       "n": "10.8",
+       "text": "Next larger element (Look 2.1)",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/next-larger-element-1587115620/1"
+       ]
+      },
+      {
+       "n": "10.9",
+       "text": "Spirally traversing a matrix",
+       "ids": [
+        54
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/spirally-traversing-a-matrix-1587115621/1"
+       ]
+      },
+      {
+       "n": "10.10",
+       "text": "K largest elements",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/k-largest-elements3736/1",
+        "https://www.youtube.com/watch?v=3DdP6Ef8YZM",
+        "https://www.geeksforgeeks.org/k-largestor-smallest-elements-in-an-array/"
+       ]
+      },
+      {
+       "n": "10.11",
+       "text": "Alien Dictionary",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/alien-dictionary/1"
+       ]
+      },
+      {
+       "n": "10.12",
+       "text": "Lowest Common Ancestor in a Binary Tree",
+       "ids": [
+        236
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "11.1",
+       "text": "Reverse words in a given string",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/reverse-words-in-a-given-string/0"
+       ]
+      },
+      {
+       "n": "11.2",
+       "text": "Possible words from Phone digits",
+       "ids": [
+        17
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/possible-words-from-phone-digits/0"
+       ]
+      },
+      {
+       "n": "11.3",
+       "text": "Remove BST keys outside the given range",
+       "ids": [
+        669
+       ],
+       "links": [
+        "https://www.geeksforgeeks.org/remove-bst-keys-outside-the-given-range/"
+       ]
+      },
+      {
+       "n": "11.4",
+       "text": "Level order traversal in spiral form (Look 7.1)",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/level-order-traversal-in-spiral-form/1"
+       ]
+      }
+     ]
+    },
+    {
+     "entries": [
+      {
+       "n": "12.1",
+       "text": "Print Anagrams Together",
+       "ids": [
+        49
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/print-anagrams-together/1"
+       ]
+      },
+      {
+       "n": "12.2",
+       "text": "Diameter of Binary Tree",
+       "ids": [
+        543
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/diameter-of-binary-tree/1"
+       ]
+      },
+      {
+       "n": "12.3",
+       "text": "Insert a node in a BST (Check 4.4 also)  (Card Binary Search tree - 05)",
+       "ids": [
+        701
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/insert-a-node-in-a-bst/1"
+       ]
+      },
+      {
+       "n": "12.4",
+       "text": "Lowest Common Ancestor in a Binary Tree  (Amazon List 1 - 05)",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1"
+       ]
+      },
+      {
+       "n": "12.5",
+       "text": "Kadane's Algorithm",
+       "ids": [
+        53
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/kadanes-algorithm/0"
+       ]
+      },
+      {
+       "n": "12.6",
+       "text": "Stock buy and sell",
+       "ids": [
+        122
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/stock-buy-and-sell/0"
+       ]
+      },
+      {
+       "n": "12.7",
+       "text": "Maximum Profit",
+       "ids": [
+        123,
+        188
+       ],
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/maximum-profit4657/1"
+       ]
+      },
+      {
+       "n": "12.8",
+       "text": "What is copy constructor in CPP",
+       "links": [
+        "https://www.geeksforgeeks.org/copy-constructor-in-cpp/"
+       ]
+      },
+      {
+       "n": "12.9",
+       "text": "LRU Cache",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/lru-cache/1"
+       ]
+      },
+      {
+       "n": "12.10",
+       "text": "Search in a matrix",
+       "links": [
+        "https://practice.geeksforgeeks.org/problems/search-in-a-matrix17201720/1"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
