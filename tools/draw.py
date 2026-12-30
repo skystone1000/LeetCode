@@ -2,7 +2,7 @@
 
 build_readmes.py calls this and writes the files into assets/. Each picture has a
 light and a dark version, and GitHub shows the one that matches the reader's theme.
-The banner (assets/banner*.png) is a photo, so it is not drawn here.
+The banner (assets/banner*.png) is made by hand, so it is not drawn here.
 
 Letters are drawn as shapes from glyphs.json, because a picture in a README cannot
 load a font. glyphs.json holds Inter and JetBrains Mono (SIL Open Font License).

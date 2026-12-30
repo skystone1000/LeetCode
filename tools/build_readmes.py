@@ -282,7 +282,7 @@ def home_page(problems, folders, videos, lists, dailies):
            + f". The {len(set(videos) & set(folders))} with a video are brighter.")
     out = ['<p align="center">',
            image(CHANNEL, '<picture><source media="(max-width: 600px)" srcset="assets/banner-small.png"><img src="assets/banner.png" width="828" '
-                          'alt="LeetCode Solutions, Explained: from brute force to optimal, in C++, Java and Python"></picture>'),
+                          'alt="LeetCode Solutions Explained: from brute force to optimal, in C++, Java and Python"></picture>'),
            "</p>", "", '<p align="center">',
            image(CHANNEL, plain("button-youtube", "Watch on YouTube")),
            image("Problems/README.md", plain("button-problems", f"All {len(folders)} problems")),

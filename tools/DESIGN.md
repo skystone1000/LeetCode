@@ -120,7 +120,7 @@ network. `--check` reports a stale page, a broken link or a folder with no data.
 - `tools/draw.py` draws the home page's pictures into `assets/` as SVG, so their numbers
   stay right. `tools/glyphs.json` holds the letter shapes (Inter and JetBrains Mono, SIL
   Open Font License), because an image in a README cannot load a font.
-- `assets/banner.png` and `banner-small.png` hold a photo, so they are made by hand and
+- `assets/banner.png` (with the photo) and `banner-small.png` (phones, no photo) are made by hand and
   carry no number that could go out of date.
 
 Covers are YouTube's own images, so they are not stored here.

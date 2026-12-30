@@ -1,5 +1,5 @@
 <p align="center">
-<a href="https://www.youtube.com/@skystone1000"><picture><source media="(max-width: 600px)" srcset="assets/banner-small.png"><img src="assets/banner.png" width="828" alt="LeetCode Solutions, Explained: from brute force to optimal, in C++, Java and Python"></picture></a>
+<a href="https://www.youtube.com/@skystone1000"><picture><source media="(max-width: 600px)" srcset="assets/banner-small.png"><img src="assets/banner.png" width="828" alt="LeetCode Solutions Explained: from brute force to optimal, in C++, Java and Python"></picture></a>
 </p>
 
 <p align="center">
