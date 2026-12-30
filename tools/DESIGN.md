@@ -1,6 +1,6 @@
 # Design: restructure for YouTube viewers
 
-Status: approved and built on the `restructure` branch, 2026-12-31. Not merged yet.
+Status: merged to `main`, 2026-12-31.
 
 ## Why
 
@@ -133,8 +133,9 @@ Covers are YouTube's own images, so no image files are stored here.
 
 ## Not in this change
 
-- **The Remotion repo.** Until it runs the script, a new daily problem arrives with
-  no README, and newly public videos do not appear.
+- **The Remotion repo.** Done separately, the same day: its daily run now updates the
+  two data files, runs the script and pushes, so a new problem gets its README and a
+  video appears here once it is public.
 - **A licence.** The Amazon `.java` files and some notes pasted into older solutions
   look like other people's work; that needs a decision first.
 - **Fixing or reformatting older code.**
