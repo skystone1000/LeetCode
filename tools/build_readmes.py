@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build every README in this repo, and the pages in Lists/.
+"""Build every README in this repo, the pages in Topics/ and Lists/, and the
+pictures on the home page.
 
     python3 tools/build_readmes.py           write the pages
     python3 tools/build_readmes.py --check   change nothing; exit 1 if a page is
@@ -9,6 +10,7 @@ Needs only Python 3, no network. The data is in tools/:
     problems.json  title, difficulty and topics; for newer problems also the idea,
                    approaches and insights
     videos.json    public videos only
+    dailies.json   which problem was LeetCode's daily on which date
     lists.json     the study lists
 A new problem folder that is not in problems.json is read from its file header.
 """
@@ -17,7 +19,10 @@ import os
 import re
 import sys
 from collections import defaultdict
+from datetime import date
 from urllib.parse import quote, unquote
+
+import draw
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PROBLEMS = os.path.join(ROOT, "Problems")
@@ -25,7 +30,7 @@ CHANNEL = "https://www.youtube.com/@skystone1000"
 LANGUAGES = {".cpp": "C++", ".java": "Java", ".py": "Python", ".kt": "Kotlin", ".sql": "SQL"}
 DOTS = {"Easy": "🟢", "Medium": "🟡", "Hard": "🔴"}
 
-# README sections. A problem goes in the first one that matches its topics, so
+# Topics. A problem goes in the first one that matches its topics, so
 # the more specific topics come first.
 SECTIONS = [
     ("Dynamic Programming", {"Dynamic Programming", "Memoization"}),
@@ -88,7 +93,7 @@ def level(p):
 
 def video_links(v, sep=" · "):
     names = (("explainer", "Explainer"), ("short", "Short"))
-    return sep.join(f"[▶ {name}]({watch(v[key])})" for key, name in names if key in v)
+    return sep.join(f"[▶&nbsp;{name}]({watch(v[key])})" for key, name in names if key in v)
 
 
 # ---------- reading the repo ----------
@@ -211,46 +216,99 @@ def index_page(problems, folders, videos):
     return "\n".join(out) + "\n"
 
 
-def home_page(problems, folders, videos, lists):
-    newest = sorted((n for n in videos if "explainer" in videos[n]),
-                    key=lambda n: (videos[n]["explainer"]["date"], n), reverse=True)[:3]
-    title = lambda n: (link(md(problems[n]["title"]), "Problems", folders[n]["folder"], "README.md")
-                       if n in folders else md(problems[n]["title"]))
-    out = ["# LeetCode Solutions, Explained", "",
-           "LeetCode problems solved in **C++, Java and Python**, from brute force to optimal, with a video for the newer ones.", "",
-           f"**[▶ YouTube channel]({CHANNEL})** · **[All {len(folders)} problems](Problems/README.md)** · **[Study lists](Lists/README.md)**", "",
-           "## Latest explainers", "", "<table>", "<tr>"]
-    for n in newest:
-        video, p = videos[n]["explainer"], problems[n]
-        alt = p["title"].replace('"', "&quot;")
-        out += ['<td width="33%" valign="top">', "",
-                f'<a href="{watch(video)}"><img src="{cover(video)}" alt="Watch: {alt}"></a>', "",
-                f"**{n}. {title(n)}**<br>{level(p)}", "", "</td>"]
-    out += ["</tr>", "</table>", "", "## Problems with a video, by topic", "",
-            f"{len(videos)} problems, each listed once. Open a topic to see them.", ""]
+def by_topic(problems, videos):
+    """[(topic, problem numbers)] for the problems with a video, biggest topic first."""
     groups = defaultdict(list)
     for n in sorted(videos):
         topics = set(problems[n]["topics"])
         groups[next((name for name, tags in SECTIONS if tags & topics), "More")].append(n)
-    for name in sorted(groups, key=lambda g: (g == "More", -len(groups[g]), g)):
-        out += ["<details>", f"<summary><b>{name}</b> ({len(groups[name])})</summary>", "",
-                "| # | Problem | Difficulty | Video |", "|---:|---|---|---|"]
-        out += [f"| {n} | {title(n)} | {level(problems[n])} | {video_links(videos[n])} |" for n in groups[name]]
-        out += ["", "</details>", ""]
+    return sorted(groups.items(), key=lambda g: (g[0] == "More", -len(g[1]), g[0]))
+
+
+def slug(name):
+    return name.lower().replace(" ", "-")
+
+
+def topic_page(name, numbers, problems, folders, videos):
+    out = [f"# {name}", "", f"{len(numbers)} problem{'s' if len(numbers) > 1 else ''} with a video. [← Home](../README.md)", "",
+           "| # | Problem | Difficulty | Video |", "|---:|---|---|---|"]
+    for n in numbers:
+        p = problems[n]
+        title = link(md(p["title"]), "..", "Problems", folders[n]["folder"], "README.md") if n in folders else md(p["title"])
+        out.append(f"| {n} | {title} | {level(p)} | {video_links(videos[n])} |")
+    return "\n".join(out) + "\n"
+
+
+def picture(name, alt, small=None):
+    """An image that follows the reader's theme. On a phone, `small` is either
+    another image or a number to shrink this one by."""
+    out = "<picture>"
+    if small:
+        phone = (lambda t: f"assets/{small}-{t}.svg") if isinstance(small, str) else (lambda t: f"assets/{name}-{t}.svg {small}x")
+        out += (f'<source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="{phone("dark")}">'
+                f'<source media="(max-width: 600px)" srcset="{phone("light")}">')
+    return out + (f'<source media="(prefers-color-scheme: dark)" srcset="assets/{name}-dark.svg">'
+                  f'<img src="assets/{name}-light.svg" alt="{alt}"></picture>')
+
+
+def daily_rows(dailies, problems, folders, videos):
+    """The newest month that has a daily, newest day first. A new month starts
+    empty by itself, with its first daily."""
+    month = max(dailies)[:7]
+    days = sorted((d for d in dailies if d.startswith(month)), reverse=True)
+    out = ["<details>", f"<summary><b>{date.fromisoformat(days[0]):%B %Y}</b> ({len(days)} problem{'s' if len(days) > 1 else ''})</summary>", "",
+           "| Date | Problem | Difficulty | Video |", "|---|---|---|---|"]
+    for d in days:
+        p = dailies[d]
+        n = p["id"]
+        title = f"{n}. {md(p['title'])}"
+        cell = link(title, "Problems", folders[n]["folder"], "README.md") if n in folders else f"[{title} ↗]({leetcode(p)})"
+        day = date.fromisoformat(d)
+        out.append(f"| {day:%b}&nbsp;{day.day} | {cell} | {level(p)} | {video_links(videos.get(n, {}))} |")
+    return out + ["", "</details>", ""]
+
+
+def home_page(problems, folders, videos, lists, dailies):
+    topics = by_topic(problems, videos)
+    image = lambda href, img: f'<a href="{href}">{img}</a>'
+    plain = lambda name, alt: f'<img src="assets/{name}.svg" alt="{alt}">'
+    tiles = [image(f"Topics/{slug(name)}.md", picture(f"topic-{slug(name)}", f"{name}: {len(ns)}", 1.3)) for name, ns in topics]
+    tiles += [image("Problems/README.md", picture("topic-all-problems", f"All problems: {len(folders)}", 1.3)),
+              image("Lists/README.md", picture("topic-study-lists", f"Study lists: {len(lists['lists'])}", 1.3))]
     counts = defaultdict(int)
     for n in folders:
         counts[problems[n]["difficulty"]] += 1
-    out += ["## Everything else", "",
-            f"- **[All {len(folders)} problems](Problems/README.md):** "
-            + " · ".join(f"{DOTS[d]} {counts[d]} {d}" for d in DOTS),
-            f"- **[Study lists](Lists/README.md):** {len(lists['lists'])} lists by topic and for Amazon interviews", "",
-            "## What is in a problem folder", "", "```",
-            "Problems/#0002. Add Two Numbers/",
-            "├── README.md      the video, the approaches and their complexity",
-            "├── *.cpp, *.java, *.py",
-            "└── old/           my earlier solution, where there is one", "```", "",
-            "The newer files can be pasted into LeetCode. Where a file has several approaches, paste one of them.", ""]
+    alt = (f"{len(folders)} squares, one per problem: " + ", ".join(f"{counts[d]} {d}" for d in DOTS)
+           + f". The {len(set(videos) & set(folders))} with a video are brighter.")
+    out = ['<p align="center">',
+           image(CHANNEL, '<picture><source media="(max-width: 600px)" srcset="assets/banner-small.png"><img src="assets/banner.png" width="828" '
+                          'alt="LeetCode Solutions, Explained: from brute force to optimal, in C++, Java and Python"></picture>'),
+           "</p>", "", '<p align="center">',
+           image(CHANNEL, plain("button-youtube", "Watch on YouTube")),
+           image("Problems/README.md", plain("button-problems", f"All {len(folders)} problems")),
+           image("Lists/README.md", plain("button-lists", f"{len(lists['lists'])} study lists")),
+           "</p>", "", f"## {len(folders)} problems solved", "", '<p align="center">',
+           image("Problems/README.md", picture("problem-map", alt, "problem-map-small")),
+           "</p>", "", "## Pick a pattern", "",
+           f"{len(videos)} problems have a video. Each number is how many are in that pattern.", "", '<p align="center">', *tiles, "</p>", ""]
+    if dailies:
+        out += ["## This month's LeetCode dailies", "", *daily_rows(dailies, problems, folders, videos)]
     return "\n".join(out)
+
+
+def home_pictures(problems, folders, videos, lists):
+    squares = [(problems[n]["difficulty"], n in videos) for n in sorted(folders)]
+    out = {"button-youtube": draw.button("Watch on YouTube", main=True),
+           "button-problems": draw.button(f"All {len(folders)} problems"),
+           "button-lists": draw.button(f"{len(lists['lists'])} study lists")}
+    counts = [(name, len(ns)) for name, ns in by_topic(problems, videos)]
+    counts += [("All problems", len(folders)), ("Study lists", len(lists["lists"]))]
+    for theme in draw.THEMES:
+        out[f"problem-map-{theme}"] = draw.problem_map(squares, theme)
+        out[f"problem-map-small-{theme}"] = draw.problem_map(squares, theme, small=True)
+        for name, n in counts:
+            out[f"topic-{slug(name)}-{theme}"] = draw.tile(name, n, theme)
+    return {f"assets/{name}.svg": text for name, text in out.items()}
 
 
 def list_page(item, info, folders, videos):
@@ -297,13 +355,17 @@ def build(errors):
     problems = {int(k): v for k, v in load("problems.json").items()}
     videos = {int(k): v for k, v in load("videos.json").items()}
     lists = load("lists.json")
+    dailies = load("dailies.json")
     folders = scan(problems, errors)
     for n in sorted(set(videos) - set(problems)):
         errors.append(f"videos.json: {n} is not in problems.json")
         del videos[n]
-    pages = {"README.md": home_page(problems, folders, videos, lists),
+    pages = {"README.md": home_page(problems, folders, videos, lists, dailies),
              "Problems/README.md": index_page(problems, folders, videos),
              "Lists/README.md": lists_index(lists, folders)}
+    pages.update(home_pictures(problems, folders, videos, lists))
+    for name, numbers in by_topic(problems, videos):
+        pages[f"Topics/{slug(name)}.md"] = topic_page(name, numbers, problems, folders, videos)
     for n, entry in folders.items():
         pages[f"Problems/{entry['folder']}/README.md"] = problem_page(n, problems[n], entry, videos.get(n))
     for item in lists["lists"]:
@@ -313,7 +375,9 @@ def build(errors):
 
 def broken_links(pages):
     for page, text in pages.items():
-        for target in re.findall(r"\]\(([^)\s]+)\)", text):
+        if not page.endswith(".md"):
+            continue
+        for target in re.findall(r"\]\(([^)\s]+)\)", text) + re.findall(r'(?:href|src|srcset)="([^"\s]+)', text):
             if "://" in target:
                 continue
             path = os.path.normpath(os.path.join(os.path.dirname(page), unquote(target)))
@@ -336,6 +400,13 @@ def main():
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 with open(path, "w", encoding="utf-8") as f:
                     f.write(text)
+    # A topic whose last video went away leaves a page and pictures nothing links to.
+    for folder, ending in (("Topics", ".md"), ("assets", ".svg")):
+        for name in sorted(os.listdir(os.path.join(ROOT, folder))):
+            if name.endswith(ending) and f"{folder}/{name}" not in pages:
+                changed.append(f"{folder}/{name}")
+                if not check:
+                    os.remove(os.path.join(ROOT, folder, name))
     if check:
         errors += [f"{page}: out of date; run python3 tools/build_readmes.py" for page in changed]
     for e in errors:

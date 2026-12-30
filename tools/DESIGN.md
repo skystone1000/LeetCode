@@ -77,11 +77,22 @@ and a direct link to each older file. No complexity is claimed, because none has
 been checked. The page uses the right LeetCode link even where the old file's
 header has the wrong one (31, 152, 394).
 
-**Main README:** one line on what this is; the channel link; the three newest public
-explainers as covers; problems with videos, grouped by topic in collapsible
-sections, each problem listed once; links to the full index and the lists. Two
-problems have a public video but no code here (1401, 3498), so they link to the
-video only.
+**Main README** (redesigned 2026-12-31, picked by the owner from three drawn options), top
+to bottom: the banner; buttons for YouTube, all problems and the study lists; the
+problem map, one square per problem in number order, coloured by difficulty and
+brighter where there is a video; a tile per topic; this month's LeetCode dailies in a
+collapsible section.
+
+- Two problems have a public video but no code here (1401, 3498), so they are on the
+  topic pages and not in the map.
+- GitHub removes styling from a README, so everything but text and tables is an image.
+  Each has a light and a dark version and GitHub shows the one that matches the
+  reader's theme; a README cannot have a switch. Phones get their own sizes.
+- The month is the one of the newest daily in `dailies.json`, not the calendar's, so it
+  resets with the first daily of a month and is never empty.
+
+**Topics:** one page per tile, listing the topic's problems with a video, each problem
+listed once.
 
 **Problems/README.md:** number, title, difficulty, topics, languages and video, in
 number order.
@@ -104,7 +115,15 @@ network. `--check` reports a stale page, a broken link or a folder with no data.
 - A folder that is not in `problems.json` yet is read from its file header, or
   reported by name if that fails.
 
-Covers are YouTube's own images, so no image files are stored here.
+- `tools/dailies.json`: which problem was LeetCode's daily on which date, since
+  2026-11-14. Every date is kept; the home page shows one month.
+- `tools/draw.py` draws the home page's pictures into `assets/` as SVG, so their numbers
+  stay right. `tools/glyphs.json` holds the letter shapes (Inter and JetBrains Mono, SIL
+  Open Font License), because an image in a README cannot load a font.
+- `assets/banner.png` and `banner-small.png` hold a photo, so they are made by hand and
+  carry no number that could go out of date.
+
+Covers are YouTube's own images, so they are not stored here.
 
 ## Approaches considered
 
