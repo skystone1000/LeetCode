@@ -2,6 +2,10 @@
 
 **🟢&nbsp;Easy** · Array · Hash Table · String · Counting · [LeetCode ↗](https://leetcode.com/problems/kth-distinct-string-in-an-array/)
 
+<a href="https://youtu.be/0SUkjY80x6g"><img src="https://i.ytimg.com/vi/0SUkjY80x6g/maxresdefault.jpg" alt="Watch the Short: Kth Distinct String in an Array" width="560"></a>
+
+**[▶ Watch the Short](https://youtu.be/0SUkjY80x6g)**
+
 ## The problem in short
 
 Return the k-th string, in list order, that appears exactly once in the array, or an empty string if there are fewer.

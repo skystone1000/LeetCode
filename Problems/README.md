@@ -1,6 +1,6 @@
 # All problems
 
-438 problems, in number order. Open a problem for its code, approaches and video. [← Home](../README.md)
+439 problems, in number order. Open a problem for its code, approaches and video. [← Home](../README.md)
 
 | # | Problem | Difficulty | Topics | Code | Video |
 |---:|---|---|---|---|---|
@@ -340,6 +340,7 @@
 | 1689 | [Partitioning Into Minimum Number Of Deci-Binary Numbers](%231689.%20Partitioning%20Into%20Minimum%20Number%20Of%20Deci-Binary%20Numbers/README.md) | 🟡&nbsp;Medium | String, Greedy | C++ |  |
 | 1716 | [Calculate Money in Leetcode Bank](%231716.%20Calculate%20Money%20in%20Leetcode%20Bank/README.md) | 🟢&nbsp;Easy | Math | C++ |  |
 | 1770 | [Maximum Score from Performing Multiplication Operations](%231770.%20Maximum%20Score%20from%20Performing%20Multiplication%20Operations/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming | C++ |  |
+| 1791 | [Find Center of Star Graph](%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | Graph Theory | C++, Java, Python |  |
 | 1807 | [Evaluate the Bracket Pairs of a String](%231807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/README.md) | 🟡&nbsp;Medium | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/A3_KeeLTgiI) |
 | 1832 | [Check if the Sentence Is Pangram](%231832.%20Check%20if%20the%20Sentence%20Is%20Pangram/README.md) | 🟢&nbsp;Easy | Hash Table, String | C++ |  |
 | 1844 | [Replace All Digits with Characters](%231844.%20Replace%20All%20Digits%20with%20Characters/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/rJPBIs2R1tE) |
@@ -348,7 +349,7 @@
 | 1961 | [Check If String Is a Prefix of Array](%231961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/README.md) | 🟢&nbsp;Easy | Array, Two Pointers, String | C++, Java, Python |  |
 | 1971 | [Find if Path Exists in Graph](%231971.%20Find%20if%20Path%20Exists%20in%20Graph/README.md) | 🟢&nbsp;Easy | Depth-First Search, Breadth-First Search, Union-Find | C++ |  |
 | 1992 | [Find All Groups of Farmland](%231992.%20Find%20All%20Groups%20of%20Farmland/README.md) | 🟡&nbsp;Medium | Array, Depth-First Search, Breadth-First Search | C++, Java, Python | [▶ Watch](https://youtu.be/kxofCl3-iv8) |
-| 2053 | [Kth Distinct String in an Array](%232053.%20Kth%20Distinct%20String%20in%20an%20Array/README.md) | 🟢&nbsp;Easy | Array, Hash Table, String | C++, Java, Python |  |
+| 2053 | [Kth Distinct String in an Array](%232053.%20Kth%20Distinct%20String%20in%20an%20Array/README.md) | 🟢&nbsp;Easy | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/0SUkjY80x6g) |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](%232060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/README.md) | 🔴&nbsp;Hard | String, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/NyxSCs_5N1E) |
 | 2076 | [Process Restricted Friend Requests](%232076.%20Process%20Restricted%20Friend%20Requests/README.md) | 🔴&nbsp;Hard | Union-Find, Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/o71Q1O93-ko) |
 | 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](%232086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/README.md) | 🟡&nbsp;Medium | String, Dynamic Programming, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/N-mAnRcfJeg) |
