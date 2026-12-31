@@ -11,16 +11,16 @@
 ## 439 problems solved
 
 <p align="center">
-<a href="Problems/README.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/problem-map-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/problem-map-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/problem-map-dark.svg"><img src="assets/problem-map-light.svg" alt="439 squares, one per problem: 165 Easy, 227 Medium, 47 Hard. The 87 with a video are brighter."></picture></a>
+<a href="Problems/README.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/problem-map-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/problem-map-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/problem-map-dark.svg"><img src="assets/problem-map-light.svg" alt="439 squares, one per problem: 165 Easy, 227 Medium, 47 Hard. The 88 with a video are brighter."></picture></a>
 </p>
 
 ## Pick a pattern
 
-89 problems have a video. Each number is how many are in that pattern.
+90 problems have a video. Each number is how many are in that pattern.
 
 <p align="center">
 <a href="Topics/dynamic-programming.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-dynamic-programming-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-dynamic-programming-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-dynamic-programming-dark.svg"><img src="assets/topic-dynamic-programming-light.svg" alt="Dynamic Programming: 19"></picture></a>
-<a href="Topics/graphs-and-grids.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-graphs-and-grids-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-graphs-and-grids-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-graphs-and-grids-dark.svg"><img src="assets/topic-graphs-and-grids-light.svg" alt="Graphs and Grids: 9"></picture></a>
+<a href="Topics/graphs-and-grids.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-graphs-and-grids-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-graphs-and-grids-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-graphs-and-grids-dark.svg"><img src="assets/topic-graphs-and-grids-light.svg" alt="Graphs and Grids: 10"></picture></a>
 <a href="Topics/math-and-bits.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-math-and-bits-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-math-and-bits-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-math-and-bits-dark.svg"><img src="assets/topic-math-and-bits-light.svg" alt="Math and Bits: 9"></picture></a>
 <a href="Topics/greedy.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-greedy-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-greedy-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-greedy-dark.svg"><img src="assets/topic-greedy-light.svg" alt="Greedy: 7"></picture></a>
 <a href="Topics/strings.md"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/topic-strings-dark.svg 1.3x"><source media="(max-width: 600px)" srcset="assets/topic-strings-light.svg 1.3x"><source media="(prefers-color-scheme: dark)" srcset="assets/topic-strings-dark.svg"><img src="assets/topic-strings-light.svg" alt="Strings: 7"></picture></a>
@@ -44,7 +44,7 @@
 
 | Date | Problem | Difficulty | Video |
 |---|---|---|---|
-| Dec&nbsp;31 | [1791. Find Center of Star Graph](Problems/%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy |  |
+| Dec&nbsp;31 | [1791. Find Center of Star Graph](Problems/%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | [▶&nbsp;Short](https://youtu.be/ygqAP99fplE) |
 | Dec&nbsp;30 | [2053. Kth Distinct String in an Array](Problems/%232053.%20Kth%20Distinct%20String%20in%20an%20Array/README.md) | 🟢&nbsp;Easy | [▶&nbsp;Short](https://youtu.be/0SUkjY80x6g) |
 | Dec&nbsp;29 | [3530. Maximum Profit from Valid Topological Order in DAG](Problems/%233530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/README.md) | 🔴&nbsp;Hard | [▶&nbsp;Short](https://youtu.be/rGpjD6d5yww) |
 | Dec&nbsp;28 | [3964. Minimum Lights to Illuminate a Road](Problems/%233964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road/README.md) | 🟡&nbsp;Medium | [▶&nbsp;Explainer](https://youtu.be/pISHtQDLsl0) · [▶&nbsp;Short](https://youtu.be/dbyzjVnPLw4) |

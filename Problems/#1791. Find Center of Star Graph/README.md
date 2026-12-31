@@ -2,6 +2,10 @@
 
 **🟢&nbsp;Easy** · Graph Theory · [LeetCode ↗](https://leetcode.com/problems/find-center-of-star-graph/)
 
+<a href="https://youtu.be/ygqAP99fplE"><img src="https://i.ytimg.com/vi/ygqAP99fplE/maxresdefault.jpg" alt="Watch the Short: Find Center of Star Graph" width="560"></a>
+
+**[▶ Watch the Short](https://youtu.be/ygqAP99fplE)**
+
 ## The problem in short
 
 A star graph has one center joined to every other node. Given its edges, return that center node.

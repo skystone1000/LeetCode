@@ -340,7 +340,7 @@
 | 1689 | [Partitioning Into Minimum Number Of Deci-Binary Numbers](%231689.%20Partitioning%20Into%20Minimum%20Number%20Of%20Deci-Binary%20Numbers/README.md) | 🟡&nbsp;Medium | String, Greedy | C++ |  |
 | 1716 | [Calculate Money in Leetcode Bank](%231716.%20Calculate%20Money%20in%20Leetcode%20Bank/README.md) | 🟢&nbsp;Easy | Math | C++ |  |
 | 1770 | [Maximum Score from Performing Multiplication Operations](%231770.%20Maximum%20Score%20from%20Performing%20Multiplication%20Operations/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming | C++ |  |
-| 1791 | [Find Center of Star Graph](%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | Graph Theory | C++, Java, Python |  |
+| 1791 | [Find Center of Star Graph](%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/ygqAP99fplE) |
 | 1807 | [Evaluate the Bracket Pairs of a String](%231807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/README.md) | 🟡&nbsp;Medium | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/A3_KeeLTgiI) |
 | 1832 | [Check if the Sentence Is Pangram](%231832.%20Check%20if%20the%20Sentence%20Is%20Pangram/README.md) | 🟢&nbsp;Easy | Hash Table, String | C++ |  |
 | 1844 | [Replace All Digits with Characters](%231844.%20Replace%20All%20Digits%20with%20Characters/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/rJPBIs2R1tE) |
