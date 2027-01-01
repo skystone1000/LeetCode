@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · Array · Prefix Sum · [LeetCode ↗](https://leetcode.com/problems/minimum-average-difference/)
 
-<a href="https://youtu.be/27QVGgx-Ez0"><img src="https://i.ytimg.com/vi/27QVGgx-Ez0/maxresdefault.jpg" alt="Watch the Short: Minimum Average Difference" width="560"></a>
+<a href="https://youtu.be/H0rZUJFPEwM"><img src="https://i.ytimg.com/vi/H0rZUJFPEwM/maxresdefault.jpg" alt="Watch the full explainer: Minimum Average Difference" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/27QVGgx-Ez0)**
+**[▶ Watch the full explainer](https://youtu.be/H0rZUJFPEwM)** · **[▶ Watch the Short](https://youtu.be/27QVGgx-Ez0)**
 
 ## The problem in short
 

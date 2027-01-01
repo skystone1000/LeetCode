@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · String · Stack · Simulation · [LeetCode ↗](https://leetcode.com/problems/resulting-string-after-adjacent-removals/)
 
-<a href="https://youtu.be/-h2x0N3Wi1w"><img src="https://i.ytimg.com/vi/-h2x0N3Wi1w/maxresdefault.jpg" alt="Watch the Short: Resulting String After Adjacent Removals" width="560"></a>
+<a href="https://youtu.be/oQsGQ5Qjjs8"><img src="https://i.ytimg.com/vi/oQsGQ5Qjjs8/maxresdefault.jpg" alt="Watch the full explainer: Resulting String After Adjacent Removals" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/-h2x0N3Wi1w)**
+**[▶ Watch the full explainer](https://youtu.be/oQsGQ5Qjjs8)** · **[▶ Watch the Short](https://youtu.be/-h2x0N3Wi1w)**
 
 ## The problem in short
 

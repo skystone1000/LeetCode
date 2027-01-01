@@ -139,7 +139,7 @@
 "265": {"title": "Paint House II", "slug": "paint-house-ii", "difficulty": "Hard", "topics": ["Array", "Dynamic Programming"]},
 "268": {"title": "Missing Number", "slug": "missing-number", "difficulty": "Easy", "topics": ["Array", "Hash Table", "Math", "Binary Search", "Bit Manipulation", "Sorting"]},
 "276": {"title": "Paint Fence", "slug": "paint-fence", "difficulty": "Medium", "topics": ["Dynamic Programming"]},
-"278": {"title": "First Bad Version", "slug": "first-bad-version", "difficulty": "Easy", "topics": ["Binary Search", "Interactive"]},
+"278": {"title": "First Bad Version", "slug": "first-bad-version", "difficulty": "Easy", "topics": ["Binary Search", "Interactive"], "idea": "Versions 1 to n turn bad at some point and stay bad. Find the first bad version using as few API calls as possible.", "approaches": [{"name": "Linear Scan", "time": "O(n)", "space": "O(1)"}, {"name": "Binary Search", "time": "O(log n)", "space": "O(1)"}], "insights": ["Good versions come first and bad ones after, so one call at mid rules out half the range.", "A bad mid might itself be the answer, so hi moves to mid, not mid - 1.", "lo + (hi - lo) / 2 keeps the middle from overflowing when n is near 2^31."]},
 "279": {"title": "Perfect Squares", "slug": "perfect-squares", "difficulty": "Medium", "topics": ["Math", "Dynamic Programming", "Breadth-First Search", "Knapsack Problem", "Complete Knapsack"]},
 "283": {"title": "Move Zeroes", "slug": "move-zeroes", "difficulty": "Easy", "topics": ["Array", "Two Pointers"]},
 "299": {"title": "Bulls and Cows", "slug": "bulls-and-cows", "difficulty": "Medium", "topics": ["Hash Table", "String", "Counting"]},

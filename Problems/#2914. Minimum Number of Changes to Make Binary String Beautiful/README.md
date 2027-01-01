@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · String · [LeetCode ↗](https://leetcode.com/problems/minimum-number-of-changes-to-make-binary-string-beautiful/)
 
-<a href="https://youtu.be/FG6G0zW_ljE"><img src="https://i.ytimg.com/vi/FG6G0zW_ljE/maxresdefault.jpg" alt="Watch the Short: Minimum Number of Changes to Make Binary String Beautiful" width="560"></a>
+<a href="https://youtu.be/1yOZmGEf4QE"><img src="https://i.ytimg.com/vi/1yOZmGEf4QE/maxresdefault.jpg" alt="Watch the full explainer: Minimum Number of Changes to Make Binary String Beautiful" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/FG6G0zW_ljE)**
+**[▶ Watch the full explainer](https://youtu.be/1yOZmGEf4QE)** · **[▶ Watch the Short](https://youtu.be/FG6G0zW_ljE)**
 
 ## The problem in short
 

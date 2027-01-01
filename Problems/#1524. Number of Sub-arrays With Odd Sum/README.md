@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · Array · Math · Dynamic Programming · Prefix Sum · [LeetCode ↗](https://leetcode.com/problems/number-of-sub-arrays-with-odd-sum/)
 
-<a href="https://youtu.be/NOMfeLUy15E"><img src="https://i.ytimg.com/vi/NOMfeLUy15E/maxresdefault.jpg" alt="Watch the Short: Number of Sub-arrays With Odd Sum" width="560"></a>
+<a href="https://youtu.be/Z8LjBh79bvY"><img src="https://i.ytimg.com/vi/Z8LjBh79bvY/maxresdefault.jpg" alt="Watch the full explainer: Number of Sub-arrays With Odd Sum" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/NOMfeLUy15E)**
+**[▶ Watch the full explainer](https://youtu.be/Z8LjBh79bvY)** · **[▶ Watch the Short](https://youtu.be/NOMfeLUy15E)**
 
 ## The problem in short
 

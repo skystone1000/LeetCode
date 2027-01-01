@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · Two Pointers · String · [LeetCode ↗](https://leetcode.com/problems/first-matching-character-from-both-ends/)
 
-<a href="https://youtu.be/fpdbsgVJWlI"><img src="https://i.ytimg.com/vi/fpdbsgVJWlI/maxresdefault.jpg" alt="Watch the Short: First Matching Character From Both Ends" width="560"></a>
+<a href="https://youtu.be/W9vNolgOTgs"><img src="https://i.ytimg.com/vi/W9vNolgOTgs/maxresdefault.jpg" alt="Watch the full explainer: First Matching Character From Both Ends" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/fpdbsgVJWlI)**
+**[▶ Watch the full explainer](https://youtu.be/W9vNolgOTgs)** · **[▶ Watch the Short](https://youtu.be/fpdbsgVJWlI)**
 
 ## The problem in short
 

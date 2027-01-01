@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · Array · Hash Table · Simulation · [LeetCode ↗](https://leetcode.com/problems/replace-elements-in-an-array/)
 
-<a href="https://youtu.be/DG_psMwBFNc"><img src="https://i.ytimg.com/vi/DG_psMwBFNc/maxresdefault.jpg" alt="Watch the Short: Replace Elements in an Array" width="560"></a>
+<a href="https://youtu.be/N4g7JOeANPw"><img src="https://i.ytimg.com/vi/N4g7JOeANPw/maxresdefault.jpg" alt="Watch the full explainer: Replace Elements in an Array" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/DG_psMwBFNc)**
+**[▶ Watch the full explainer](https://youtu.be/N4g7JOeANPw)** · **[▶ Watch the Short](https://youtu.be/DG_psMwBFNc)**
 
 ## The problem in short
 

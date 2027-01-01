@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · String · Dynamic Programming · Greedy · [LeetCode ↗](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/)
 
-<a href="https://youtu.be/N-mAnRcfJeg"><img src="https://i.ytimg.com/vi/N-mAnRcfJeg/maxresdefault.jpg" alt="Watch the Short: Minimum Number of Food Buckets to Feed the Hamsters" width="560"></a>
+<a href="https://youtu.be/XBws1VNAZfA"><img src="https://i.ytimg.com/vi/XBws1VNAZfA/maxresdefault.jpg" alt="Watch the full explainer: Minimum Number of Food Buckets to Feed the Hamsters" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/N-mAnRcfJeg)**
+**[▶ Watch the full explainer](https://youtu.be/XBws1VNAZfA)** · **[▶ Watch the Short](https://youtu.be/N-mAnRcfJeg)**
 
 ## The problem in short
 

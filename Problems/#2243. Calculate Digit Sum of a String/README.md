@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · String · Simulation · [LeetCode ↗](https://leetcode.com/problems/calculate-digit-sum-of-a-string/)
 
-<a href="https://youtu.be/ON32ocQNWEI"><img src="https://i.ytimg.com/vi/ON32ocQNWEI/maxresdefault.jpg" alt="Watch the Short: Calculate Digit Sum of a String" width="560"></a>
+<a href="https://youtu.be/921QbPIoyfY"><img src="https://i.ytimg.com/vi/921QbPIoyfY/maxresdefault.jpg" alt="Watch the full explainer: Calculate Digit Sum of a String" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/ON32ocQNWEI)**
+**[▶ Watch the full explainer](https://youtu.be/921QbPIoyfY)** · **[▶ Watch the Short](https://youtu.be/ON32ocQNWEI)**
 
 ## The problem in short
 

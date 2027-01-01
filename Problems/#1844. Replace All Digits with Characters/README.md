@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · String · [LeetCode ↗](https://leetcode.com/problems/replace-all-digits-with-characters/)
 
-<a href="https://youtu.be/rJPBIs2R1tE"><img src="https://i.ytimg.com/vi/rJPBIs2R1tE/maxresdefault.jpg" alt="Watch the Short: Replace All Digits with Characters" width="560"></a>
+<a href="https://youtu.be/PdCONmUyYWU"><img src="https://i.ytimg.com/vi/PdCONmUyYWU/maxresdefault.jpg" alt="Watch the full explainer: Replace All Digits with Characters" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/rJPBIs2R1tE)**
+**[▶ Watch the full explainer](https://youtu.be/PdCONmUyYWU)** · **[▶ Watch the Short](https://youtu.be/rJPBIs2R1tE)**
 
 ## The problem in short
 

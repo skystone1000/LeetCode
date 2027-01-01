@@ -2,9 +2,9 @@
 
 **🟡&nbsp;Medium** · Array · Depth-First Search · Breadth-First Search · Matrix · [LeetCode ↗](https://leetcode.com/problems/find-all-groups-of-farmland/)
 
-<a href="https://youtu.be/kxofCl3-iv8"><img src="https://i.ytimg.com/vi/kxofCl3-iv8/maxresdefault.jpg" alt="Watch the Short: Find All Groups of Farmland" width="560"></a>
+<a href="https://youtu.be/eQZPRQbOcvA"><img src="https://i.ytimg.com/vi/eQZPRQbOcvA/maxresdefault.jpg" alt="Watch the full explainer: Find All Groups of Farmland" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/kxofCl3-iv8)**
+**[▶ Watch the full explainer](https://youtu.be/eQZPRQbOcvA)** · **[▶ Watch the Short](https://youtu.be/kxofCl3-iv8)**
 
 ## The problem in short
 

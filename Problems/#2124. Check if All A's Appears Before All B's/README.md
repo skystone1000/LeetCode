@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · String · [LeetCode ↗](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/)
 
-<a href="https://youtu.be/p_Pp3UJTTMo"><img src="https://i.ytimg.com/vi/p_Pp3UJTTMo/maxresdefault.jpg" alt="Watch the Short: Check if All A's Appears Before All B's" width="560"></a>
+<a href="https://youtu.be/HpVk3q2qfVY"><img src="https://i.ytimg.com/vi/HpVk3q2qfVY/maxresdefault.jpg" alt="Watch the full explainer: Check if All A's Appears Before All B's" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/p_Pp3UJTTMo)**
+**[▶ Watch the full explainer](https://youtu.be/HpVk3q2qfVY)** · **[▶ Watch the Short](https://youtu.be/p_Pp3UJTTMo)**
 
 ## The problem in short
 

@@ -144,7 +144,7 @@
 | 265 | [Paint House II](%230265.%20Paint%20House%20II/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming | C++ |  |
 | 268 | [Missing Number](%230268.%20Missing%20Number/README.md) | 🟢&nbsp;Easy | Array, Hash Table, Math | C++ |  |
 | 276 | [Paint Fence](%230276.%20Paint%20Fence/README.md) | 🟡&nbsp;Medium | Dynamic Programming | C++ |  |
-| 278 | [First Bad Version](%230278.%20First%20Bad%20Version/README.md) | 🟢&nbsp;Easy | Binary Search, Interactive | C++ |  |
+| 278 | [First Bad Version](%230278.%20First%20Bad%20Version/README.md) | 🟢&nbsp;Easy | Binary Search, Interactive | C++, Java, Python |  |
 | 279 | [Perfect Squares](%230279.%20Perfect%20Squares/README.md) | 🟡&nbsp;Medium | Math, Dynamic Programming, Breadth-First Search | C++ |  |
 | 283 | [Move Zeroes](%230283.%20Move%20Zeroes/README.md) | 🟢&nbsp;Easy | Array, Two Pointers | C++ |  |
 | 299 | [Bulls and Cows](%230299.%20Bulls%20and%20Cows/README.md) | 🟡&nbsp;Medium | Hash Table, String, Counting | C++ |  |
@@ -320,7 +320,7 @@
 | 1480 | [Running Sum of 1d Array](%231480.%20Running%20Sum%20of%201d%20Array/README.md) | 🟢&nbsp;Easy | Array, Prefix Sum | C++ |  |
 | 1491 | [Average Salary Excluding the Minimum and Maximum Salary](%231491.%20Average%20Salary%20Excluding%20the%20Minimum%20and%20Maximum%20Salary/README.md) | 🟢&nbsp;Easy | Array, Sorting | C++ |  |
 | 1520 | [Maximum Number of Non-Overlapping Substrings](%231520.%20Maximum%20Number%20of%20Non-Overlapping%20Substrings/README.md) | 🔴&nbsp;Hard | Hash Table, String, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/-qqsMqea9AE) |
-| 1524 | [Number of Sub-arrays With Odd Sum](%231524.%20Number%20of%20Sub-arrays%20With%20Odd%20Sum/README.md) | 🟡&nbsp;Medium | Array, Math, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/NOMfeLUy15E) |
+| 1524 | [Number of Sub-arrays With Odd Sum](%231524.%20Number%20of%20Sub-arrays%20With%20Odd%20Sum/README.md) | 🟡&nbsp;Medium | Array, Math, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/Z8LjBh79bvY) |
 | 1528 | [Shuffle String](%231528.%20Shuffle%20String/README.md) | 🟢&nbsp;Easy | Array, String | C++ |  |
 | 1529 | [Minimum Suffix Flips](%231529.%20Minimum%20Suffix%20Flips/README.md) | 🟡&nbsp;Medium | String, Greedy | C++ |  |
 | 1530 | [Number of Good Leaf Nodes Pairs](%231530.%20Number%20of%20Good%20Leaf%20Nodes%20Pairs/README.md) | 🟡&nbsp;Medium | Tree, Depth-First Search, Binary Tree | C++ |  |
@@ -343,20 +343,20 @@
 | 1791 | [Find Center of Star Graph](%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/ygqAP99fplE) |
 | 1807 | [Evaluate the Bracket Pairs of a String](%231807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/README.md) | 🟡&nbsp;Medium | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/A3_KeeLTgiI) |
 | 1832 | [Check if the Sentence Is Pangram](%231832.%20Check%20if%20the%20Sentence%20Is%20Pangram/README.md) | 🟢&nbsp;Easy | Hash Table, String | C++ |  |
-| 1844 | [Replace All Digits with Characters](%231844.%20Replace%20All%20Digits%20with%20Characters/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/rJPBIs2R1tE) |
+| 1844 | [Replace All Digits with Characters](%231844.%20Replace%20All%20Digits%20with%20Characters/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/PdCONmUyYWU) |
 | 1882 | [Process Tasks Using Servers](%231882.%20Process%20Tasks%20Using%20Servers/README.md) | 🟡&nbsp;Medium | Array, Heap (Priority Queue) | C++, Java, Python | [▶ Watch](https://youtu.be/QxW0lwIpGXg) |
 | 1920 | [Build Array from Permutation](%231920.%20Build%20Array%20from%20Permutation/README.md) | 🟢&nbsp;Easy | Array, Simulation | C++ |  |
 | 1961 | [Check If String Is a Prefix of Array](%231961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/README.md) | 🟢&nbsp;Easy | Array, Two Pointers, String | C++, Java, Python |  |
 | 1971 | [Find if Path Exists in Graph](%231971.%20Find%20if%20Path%20Exists%20in%20Graph/README.md) | 🟢&nbsp;Easy | Depth-First Search, Breadth-First Search, Union-Find | C++ |  |
-| 1992 | [Find All Groups of Farmland](%231992.%20Find%20All%20Groups%20of%20Farmland/README.md) | 🟡&nbsp;Medium | Array, Depth-First Search, Breadth-First Search | C++, Java, Python | [▶ Watch](https://youtu.be/kxofCl3-iv8) |
+| 1992 | [Find All Groups of Farmland](%231992.%20Find%20All%20Groups%20of%20Farmland/README.md) | 🟡&nbsp;Medium | Array, Depth-First Search, Breadth-First Search | C++, Java, Python | [▶ Watch](https://youtu.be/eQZPRQbOcvA) |
 | 2053 | [Kth Distinct String in an Array](%232053.%20Kth%20Distinct%20String%20in%20an%20Array/README.md) | 🟢&nbsp;Easy | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/0SUkjY80x6g) |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](%232060.%20Check%20if%20an%20Original%20String%20Exists%20Given%20Two%20Encoded%20Strings/README.md) | 🔴&nbsp;Hard | String, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/NyxSCs_5N1E) |
 | 2076 | [Process Restricted Friend Requests](%232076.%20Process%20Restricted%20Friend%20Requests/README.md) | 🔴&nbsp;Hard | Union-Find, Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/o71Q1O93-ko) |
-| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](%232086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/README.md) | 🟡&nbsp;Medium | String, Dynamic Programming, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/N-mAnRcfJeg) |
+| 2086 | [Minimum Number of Food Buckets to Feed the Hamsters](%232086.%20Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters/README.md) | 🟡&nbsp;Medium | String, Dynamic Programming, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/XBws1VNAZfA) |
 | 2089 | [Find Target Indices After Sorting Array](%232089.%20Find%20Target%20Indices%20After%20Sorting%20Array/README.md) | 🟢&nbsp;Easy | Array, Binary Search, Sorting | C++, Java, Python | [▶ Watch](https://youtu.be/9SfO0S8AO3Q) |
 | 2097 | [Valid Arrangement of Pairs](%232097.%20Valid%20Arrangement%20of%20Pairs/README.md) | 🔴&nbsp;Hard | Array, Depth-First Search, Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/wQfBh6kM2oc) |
 | 2104 | [Sum of Subarray Ranges](%232104.%20Sum%20of%20Subarray%20Ranges/README.md) | 🟡&nbsp;Medium | Array, Stack, Monotonic Stack | C++, Java, Python | [▶ Watch](https://youtu.be/I8aZqngPjHM) |
-| 2124 | [Check if All A's Appears Before All B's](%232124.%20Check%20if%20All%20A%27s%20Appears%20Before%20All%20B%27s/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/p_Pp3UJTTMo) |
+| 2124 | [Check if All A's Appears Before All B's](%232124.%20Check%20if%20All%20A%27s%20Appears%20Before%20All%20B%27s/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/HpVk3q2qfVY) |
 | 2190 | [Most Frequent Number Following Key In an Array](%232190.%20Most%20Frequent%20Number%20Following%20Key%20In%20an%20Array/README.md) | 🟢&nbsp;Easy | Array, Hash Table, Counting | C++ |  |
 | 2191 | [Sort the Jumbled Numbers](%232191.%20Sort%20the%20Jumbled%20Numbers/README.md) | 🟡&nbsp;Medium | Array, Sorting | C++ |  |
 | 2194 | [Cells in a Range on an Excel Sheet](%232194.%20Cells%20in%20a%20Range%20on%20an%20Excel%20Sheet/README.md) | 🟢&nbsp;Easy | String | C++ |  |
@@ -367,12 +367,12 @@
 | 2210 | [Count Hills and Valleys in an Array](%232210.%20Count%20Hills%20and%20Valleys%20in%20an%20Array/README.md) | 🟢&nbsp;Easy | Array | C++ |  |
 | 2239 | [Find Closest Number to Zero](%232239.%20Find%20Closest%20Number%20to%20Zero/README.md) | 🟢&nbsp;Easy | Array | C++ |  |
 | 2240 | [Number of Ways to Buy Pens and Pencils](%232240.%20Number%20of%20Ways%20to%20Buy%20Pens%20and%20Pencils/README.md) | 🟡&nbsp;Medium | Math, Enumeration | C++ |  |
-| 2243 | [Calculate Digit Sum of a String](%232243.%20Calculate%20Digit%20Sum%20of%20a%20String/README.md) | 🟢&nbsp;Easy | String, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/ON32ocQNWEI) |
-| 2256 | [Minimum Average Difference](%232256.%20Minimum%20Average%20Difference/README.md) | 🟡&nbsp;Medium | Array, Prefix Sum | C++, Java, Python | [▶ Watch](https://youtu.be/27QVGgx-Ez0) |
+| 2243 | [Calculate Digit Sum of a String](%232243.%20Calculate%20Digit%20Sum%20of%20a%20String/README.md) | 🟢&nbsp;Easy | String, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/921QbPIoyfY) |
+| 2256 | [Minimum Average Difference](%232256.%20Minimum%20Average%20Difference/README.md) | 🟡&nbsp;Medium | Array, Prefix Sum | C++, Java, Python | [▶ Watch](https://youtu.be/H0rZUJFPEwM) |
 | 2262 | [Total Appeal of A String](%232262.%20Total%20Appeal%20of%20A%20String/README.md) | 🔴&nbsp;Hard | Hash Table, String, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/M6grb-9JRD4) |
 | 2265 | [Count Nodes Equal to Average of Subtree](%232265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/README.md) | 🟡&nbsp;Medium | Tree, Depth-First Search, Binary Tree | C++, Java, Python |  |
 | 2267 | [Check if There Is a Valid Parentheses String Path](%232267.%20Check%20if%20There%20Is%20a%20Valid%20Parentheses%20String%20Path/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming, Matrix | C++, Java, Python | [▶ Watch](https://youtu.be/YcvEIAz5Gic) |
-| 2295 | [Replace Elements in an Array](%232295.%20Replace%20Elements%20in%20an%20Array/README.md) | 🟡&nbsp;Medium | Array, Hash Table, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/DG_psMwBFNc) |
+| 2295 | [Replace Elements in an Array](%232295.%20Replace%20Elements%20in%20an%20Array/README.md) | 🟡&nbsp;Medium | Array, Hash Table, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/N4g7JOeANPw) |
 | 2333 | [Minimum Sum of Squared Difference](%232333.%20Minimum%20Sum%20of%20Squared%20Difference/README.md) | 🟡&nbsp;Medium | Array, Binary Search, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/41WRpKyvBz0) |
 | 2409 | [Count Days Spent Together](%232409.%20Count%20Days%20Spent%20Together/README.md) | 🟢&nbsp;Easy | Math, String | C++, Java, Python | [▶ Watch](https://youtu.be/FjTWkbIZtLQ) |
 | 2472 | [Maximum Number of Non-overlapping Palindrome Substrings](%232472.%20Maximum%20Number%20of%20Non-overlapping%20Palindrome%20Substrings/README.md) | 🔴&nbsp;Hard | Two Pointers, String, Dynamic Programming | C++, Java, Python | [▶ Watch](https://youtu.be/FAGL6oqipco) |
@@ -385,13 +385,13 @@
 | 2897 | [Apply Operations on Array to Maximize Sum of Squares](%232897.%20Apply%20Operations%20on%20Array%20to%20Maximize%20Sum%20of%20Squares/README.md) | 🔴&nbsp;Hard | Array, Hash Table, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/TFcWyPU_8Pc) |
 | 2911 | [Minimum Changes to Make K Semi-palindromes](%232911.%20Minimum%20Changes%20to%20Make%20K%20Semi-palindromes/README.md) | 🔴&nbsp;Hard | Two Pointers, String, Dynamic Programming | C++, Java, Python |  |
 | 2913 | [Subarrays Distinct Element Sum of Squares I](%232913.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20I/README.md) | 🟢&nbsp;Easy | Array, Hash Table, Binary Indexed Tree | C++, Java, Python | [▶ Watch](https://youtu.be/SbQ1nwguLGs) |
-| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](%232914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful/README.md) | 🟡&nbsp;Medium | String | C++, Java, Python | [▶ Watch](https://youtu.be/FG6G0zW_ljE) |
+| 2914 | [Minimum Number of Changes to Make Binary String Beautiful](%232914.%20Minimum%20Number%20of%20Changes%20to%20Make%20Binary%20String%20Beautiful/README.md) | 🟡&nbsp;Medium | String | C++, Java, Python | [▶ Watch](https://youtu.be/1yOZmGEf4QE) |
 | 2916 | [Subarrays Distinct Element Sum of Squares II](%232916.%20Subarrays%20Distinct%20Element%20Sum%20of%20Squares%20II/README.md) | 🔴&nbsp;Hard | Array, Hash Table, Binary Indexed Tree | C++, Java, Python | [▶ Watch](https://youtu.be/4fBw73YUhtU) |
 | 3041 | [Maximize Consecutive Elements in an Array After Modification](%233041.%20Maximize%20Consecutive%20Elements%20in%20an%20Array%20After%20Modification/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming, Sorting | C++, Java, Python | [▶ Watch](https://youtu.be/iNv1kK0r5ZU) |
 | 3105 | [Longest Strictly Increasing or Strictly Decreasing Subarray](%233105.%20Longest%20Strictly%20Increasing%20or%20Strictly%20Decreasing%20Subarray/README.md) | 🟢&nbsp;Easy | Array | C++, Java, Python |  |
 | 3331 | [Find Subtree Sizes After Changes](%233331.%20Find%20Subtree%20Sizes%20After%20Changes/README.md) | 🟡&nbsp;Medium | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/gmTrNa1S5Ys) |
-| 3360 | [Stone Removal Game](%233360.%20Stone%20Removal%20Game/README.md) | 🟢&nbsp;Easy | Math, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/5_mk6-Uu3gI) |
-| 3364 | [Minimum Positive Sum Subarray](%233364.%20Minimum%20Positive%20Sum%20Subarray/README.md) | 🟢&nbsp;Easy | Array, Sliding Window, Prefix Sum | C++, Java, Python | [▶ Watch](https://youtu.be/owf5DZMZabQ) |
+| 3360 | [Stone Removal Game](%233360.%20Stone%20Removal%20Game/README.md) | 🟢&nbsp;Easy | Math, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/efoNecCJVy4) |
+| 3364 | [Minimum Positive Sum Subarray](%233364.%20Minimum%20Positive%20Sum%20Subarray/README.md) | 🟢&nbsp;Easy | Array, Sliding Window, Prefix Sum | C++, Java, Python | [▶ Watch](https://youtu.be/d9kBDTzPBSw) |
 | 3411 | [Maximum Subarray With Equal Products](%233411.%20Maximum%20Subarray%20With%20Equal%20Products/README.md) | 🟢&nbsp;Easy | Array, Math, Sliding Window | C++, Java, Python | [▶ Watch](https://youtu.be/--pgHTEnMO4) |
 | 3414 | [Maximum Score of Non-overlapping Intervals](%233414.%20Maximum%20Score%20of%20Non-overlapping%20Intervals/README.md) | 🔴&nbsp;Hard | Array, Binary Search, Dynamic Programming | C++, Java, Python |  |
 | 3420 | [Count Non-Decreasing Subarrays After K Operations](%233420.%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/README.md) | 🔴&nbsp;Hard | Array, Stack, Segment Tree | C++, Java, Python | [▶ Watch](https://youtu.be/5eKasaLbpQ8) |
@@ -403,12 +403,12 @@
 | 3530 | [Maximum Profit from Valid Topological Order in DAG](%233530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming, Bit Manipulation | C++, Java, Python | [▶ Watch](https://youtu.be/rGpjD6d5yww) |
 | 3532 | [Path Existence Queries in a Graph I](%233532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I/README.md) | 🟡&nbsp;Medium | Array, Hash Table, Binary Search | C++ |  |
 | 3537 | [Fill a Special Grid](%233537.%20Fill%20a%20Special%20Grid/README.md) | 🟡&nbsp;Medium | Array, Divide and Conquer, Matrix | C++ |  |
-| 3545 | [Minimum Deletions for At Most K Distinct Characters](%233545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/README.md) | 🟢&nbsp;Easy | Hash Table, String, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/fdLhTjd3zW4) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](%233545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/README.md) | 🟢&nbsp;Easy | Hash Table, String, Greedy | C++, Java, Python | [▶ Watch](https://youtu.be/w-Txjo8KXqM) |
 | 3550 | [Smallest Index With Digit Sum Equal to Index](%233550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index/README.md) | 🟢&nbsp;Easy | Array, Math | C++, Java, Python | [▶ Watch](https://youtu.be/gSYDJaXcQmY) |
 | 3551 | [Minimum Swaps to Sort by Digit Sum](%233551.%20Minimum%20Swaps%20to%20Sort%20by%20Digit%20Sum/README.md) | 🟡&nbsp;Medium | Array, Hash Table, Sorting | C++, Java, Python | [▶ Watch](https://youtu.be/uGDUuWos1Zc) |
 | 3556 | [Sum of Largest Prime Substrings](%233556.%20Sum%20of%20Largest%20Prime%20Substrings/README.md) | 🟡&nbsp;Medium | Hash Table, Math, String | C++ |  |
 | 3558 | [Number of Ways to Assign Edge Weights I](%233558.%20Number%20of%20Ways%20to%20Assign%20Edge%20Weights%20I/README.md) | 🟡&nbsp;Medium | Math, Tree, Depth-First Search | C++ |  |
-| 3561 | [Resulting String After Adjacent Removals](%233561.%20Resulting%20String%20After%20Adjacent%20Removals/README.md) | 🟡&nbsp;Medium | String, Stack, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/-h2x0N3Wi1w) |
+| 3561 | [Resulting String After Adjacent Removals](%233561.%20Resulting%20String%20After%20Adjacent%20Removals/README.md) | 🟡&nbsp;Medium | String, Stack, Simulation | C++, Java, Python | [▶ Watch](https://youtu.be/oQsGQ5Qjjs8) |
 | 3619 | [Count Islands With Total Value Divisible by K](%233619.%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K/README.md) | 🟡&nbsp;Medium | Array, Depth-First Search, Breadth-First Search | C++, Java, Python | [▶ Watch](https://youtu.be/YaVpJE7SM_c) |
 | 3629 | [Minimum Jumps to Reach End via Prime Teleportation](%233629.%20Minimum%20Jumps%20to%20Reach%20End%20via%20Prime%20Teleportation/README.md) | 🟡&nbsp;Medium | Array, Hash Table, Math | C++, Java, Python |  |
 | 3644 | [Maximum K to Sort a Permutation](%233644.%20Maximum%20K%20to%20Sort%20a%20Permutation/README.md) | 🟡&nbsp;Medium | Array, Bit Manipulation | C++, Java, Python | [▶ Watch](https://youtu.be/kEKHT-hFk34) |
@@ -427,7 +427,7 @@
 | 3871 | [Count Commas in Range II](%233871.%20Count%20Commas%20in%20Range%20II/README.md) | 🟡&nbsp;Medium | Math | C++, Java, Python |  |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](%233872.%20Longest%20Arithmetic%20Sequence%20After%20Changing%20At%20Most%20One%20Element/README.md) | 🟡&nbsp;Medium | Array, Enumeration | C++, Java, Python | [▶ Watch](https://youtu.be/NL0Aptr9eTg) |
 | 3882 | [Minimum XOR Path in a Grid](%233882.%20Minimum%20XOR%20Path%20in%20a%20Grid/README.md) | 🟡&nbsp;Medium | Array, Dynamic Programming, Bit Manipulation | C++, Java, Python | [▶ Watch](https://youtu.be/aUkNM5HK7Yo) |
-| 3884 | [First Matching Character From Both Ends](%233884.%20First%20Matching%20Character%20From%20Both%20Ends/README.md) | 🟢&nbsp;Easy | Two Pointers, String | C++, Java, Python | [▶ Watch](https://youtu.be/fpdbsgVJWlI) |
+| 3884 | [First Matching Character From Both Ends](%233884.%20First%20Matching%20Character%20From%20Both%20Ends/README.md) | 🟢&nbsp;Easy | Two Pointers, String | C++, Java, Python | [▶ Watch](https://youtu.be/W9vNolgOTgs) |
 | 3886 | [Sum of Sortable Integers](%233886.%20Sum%20of%20Sortable%20Integers/README.md) | 🔴&nbsp;Hard | Array, Math, Sorting | C++, Java, Python | [▶ Watch](https://youtu.be/NgNVCzyldk8) |
 | 3894 | [Traffic Signal Color](%233894.%20Traffic%20Signal%20Color/README.md) | 🟢&nbsp;Easy | Math, String, Simulation | C++, Java, Python |  |
 | 3903 | [Smallest Stable Index I](%233903.%20Smallest%20Stable%20Index%20I/README.md) | 🟢&nbsp;Easy | Array, Prefix Sum | C++, Java, Python |  |

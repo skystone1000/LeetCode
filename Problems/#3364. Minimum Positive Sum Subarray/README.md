@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · Array · Sliding Window · Prefix Sum · [LeetCode ↗](https://leetcode.com/problems/minimum-positive-sum-subarray/)
 
-<a href="https://youtu.be/owf5DZMZabQ"><img src="https://i.ytimg.com/vi/owf5DZMZabQ/maxresdefault.jpg" alt="Watch the Short: Minimum Positive Sum Subarray" width="560"></a>
+<a href="https://youtu.be/d9kBDTzPBSw"><img src="https://i.ytimg.com/vi/d9kBDTzPBSw/maxresdefault.jpg" alt="Watch the full explainer: Minimum Positive Sum Subarray" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/owf5DZMZabQ)**
+**[▶ Watch the full explainer](https://youtu.be/d9kBDTzPBSw)** · **[▶ Watch the Short](https://youtu.be/owf5DZMZabQ)**
 
 ## The problem in short
 

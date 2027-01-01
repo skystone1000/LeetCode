@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · Math · Simulation · [LeetCode ↗](https://leetcode.com/problems/stone-removal-game/)
 
-<a href="https://youtu.be/5_mk6-Uu3gI"><img src="https://i.ytimg.com/vi/5_mk6-Uu3gI/maxresdefault.jpg" alt="Watch the Short: Stone Removal Game" width="560"></a>
+<a href="https://youtu.be/efoNecCJVy4"><img src="https://i.ytimg.com/vi/efoNecCJVy4/maxresdefault.jpg" alt="Watch the full explainer: Stone Removal Game" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/5_mk6-Uu3gI)**
+**[▶ Watch the full explainer](https://youtu.be/efoNecCJVy4)** · **[▶ Watch the Short](https://youtu.be/5_mk6-Uu3gI)**
 
 ## The problem in short
 

@@ -2,9 +2,9 @@
 
 **🟢&nbsp;Easy** · Hash Table · String · Greedy · Sorting · Counting · [LeetCode ↗](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/)
 
-<a href="https://youtu.be/fdLhTjd3zW4"><img src="https://i.ytimg.com/vi/fdLhTjd3zW4/maxresdefault.jpg" alt="Watch the Short: Minimum Deletions for At Most K Distinct Characters" width="560"></a>
+<a href="https://youtu.be/w-Txjo8KXqM"><img src="https://i.ytimg.com/vi/w-Txjo8KXqM/maxresdefault.jpg" alt="Watch the full explainer: Minimum Deletions for At Most K Distinct Characters" width="560"></a>
 
-**[▶ Watch the Short](https://youtu.be/fdLhTjd3zW4)**
+**[▶ Watch the full explainer](https://youtu.be/w-Txjo8KXqM)** · **[▶ Watch the Short](https://youtu.be/fdLhTjd3zW4)**
 
 ## The problem in short
 
