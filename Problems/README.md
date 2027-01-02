@@ -1,6 +1,6 @@
 # All problems
 
-439 problems, in number order. Open a problem for its code, approaches and video. [← Home](../README.md)
+440 problems, in number order. Open a problem for its code, approaches and video. [← Home](../README.md)
 
 | # | Problem | Difficulty | Topics | Code | Video |
 |---:|---|---|---|---|---|
@@ -144,7 +144,7 @@
 | 265 | [Paint House II](%230265.%20Paint%20House%20II/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming | C++ |  |
 | 268 | [Missing Number](%230268.%20Missing%20Number/README.md) | 🟢&nbsp;Easy | Array, Hash Table, Math | C++ |  |
 | 276 | [Paint Fence](%230276.%20Paint%20Fence/README.md) | 🟡&nbsp;Medium | Dynamic Programming | C++ |  |
-| 278 | [First Bad Version](%230278.%20First%20Bad%20Version/README.md) | 🟢&nbsp;Easy | Binary Search, Interactive | C++, Java, Python |  |
+| 278 | [First Bad Version](%230278.%20First%20Bad%20Version/README.md) | 🟢&nbsp;Easy | Binary Search, Interactive | C++, Java, Python | [▶ Watch](https://youtu.be/_QGWUSnhmbs) |
 | 279 | [Perfect Squares](%230279.%20Perfect%20Squares/README.md) | 🟡&nbsp;Medium | Math, Dynamic Programming, Breadth-First Search | C++ |  |
 | 283 | [Move Zeroes](%230283.%20Move%20Zeroes/README.md) | 🟢&nbsp;Easy | Array, Two Pointers | C++ |  |
 | 299 | [Bulls and Cows](%230299.%20Bulls%20and%20Cows/README.md) | 🟡&nbsp;Medium | Hash Table, String, Counting | C++ |  |
@@ -341,6 +341,7 @@
 | 1716 | [Calculate Money in Leetcode Bank](%231716.%20Calculate%20Money%20in%20Leetcode%20Bank/README.md) | 🟢&nbsp;Easy | Math | C++ |  |
 | 1770 | [Maximum Score from Performing Multiplication Operations](%231770.%20Maximum%20Score%20from%20Performing%20Multiplication%20Operations/README.md) | 🔴&nbsp;Hard | Array, Dynamic Programming | C++ |  |
 | 1791 | [Find Center of Star Graph](%231791.%20Find%20Center%20of%20Star%20Graph/README.md) | 🟢&nbsp;Easy | Graph Theory | C++, Java, Python | [▶ Watch](https://youtu.be/ygqAP99fplE) |
+| 1796 | [Second Largest Digit in a String](%231796.%20Second%20Largest%20Digit%20in%20a%20String/README.md) | 🟢&nbsp;Easy | Hash Table, String | C++, Java, Python |  |
 | 1807 | [Evaluate the Bracket Pairs of a String](%231807.%20Evaluate%20the%20Bracket%20Pairs%20of%20a%20String/README.md) | 🟡&nbsp;Medium | Array, Hash Table, String | C++, Java, Python | [▶ Watch](https://youtu.be/A3_KeeLTgiI) |
 | 1832 | [Check if the Sentence Is Pangram](%231832.%20Check%20if%20the%20Sentence%20Is%20Pangram/README.md) | 🟢&nbsp;Easy | Hash Table, String | C++ |  |
 | 1844 | [Replace All Digits with Characters](%231844.%20Replace%20All%20Digits%20with%20Characters/README.md) | 🟢&nbsp;Easy | String | C++, Java, Python | [▶ Watch](https://youtu.be/PdCONmUyYWU) |

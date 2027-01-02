@@ -46,5 +46,6 @@
 "2026-12-29": {"id": 3530, "title": "Maximum Profit from Valid Topological Order in DAG", "slug": "maximum-profit-from-valid-topological-order-in-dag", "difficulty": "Hard"},
 "2026-12-30": {"id": 2053, "title": "Kth Distinct String in an Array", "slug": "kth-distinct-string-in-an-array", "difficulty": "Easy"},
 "2026-12-31": {"id": 1791, "title": "Find Center of Star Graph", "slug": "find-center-of-star-graph", "difficulty": "Easy"},
-"2027-01-01": {"id": 278, "title": "First Bad Version", "slug": "first-bad-version", "difficulty": "Easy"}
+"2027-01-01": {"id": 278, "title": "First Bad Version", "slug": "first-bad-version", "difficulty": "Easy"},
+"2027-01-02": {"id": 1796, "title": "Second Largest Digit in a String", "slug": "second-largest-digit-in-a-string", "difficulty": "Easy"}
 }

@@ -2,6 +2,10 @@
 
 **🟢&nbsp;Easy** · Binary Search · Interactive · [LeetCode ↗](https://leetcode.com/problems/first-bad-version/)
 
+<a href="https://youtu.be/_QGWUSnhmbs"><img src="https://i.ytimg.com/vi/_QGWUSnhmbs/maxresdefault.jpg" alt="Watch the Short: First Bad Version" width="560"></a>
+
+**[▶ Watch the Short](https://youtu.be/_QGWUSnhmbs)**
+
 ## The problem in short
 
 Versions 1 to n turn bad at some point and stay bad. Find the first bad version using as few API calls as possible.
